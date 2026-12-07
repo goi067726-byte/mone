@@ -175,19 +175,20 @@ button{font:inherit}
     </div>
   </sc-if>
 </section>
-<section id="situations" ref="{{ sitRef }}" data-screen-label="Ситуации" aria-labelledby="sit-h" style="position: relative; overflow: hidden; min-height: var(--s-mh, max(100vh, 760px)); box-sizing: border-box; padding: var(--s-pad, 128px 7% 120px); background: #2F3B31; color: #F3ECE0; font-family: 'Manrope', sans-serif;">
+<section id="situations" ref="{{ sitRef }}" data-screen-label="Ситуации" aria-labelledby="sit-h" style="position: relative; overflow: hidden; min-height: var(--s-mh, max(100vh, 760px)); box-sizing: border-box; padding: var(--s-pad, 128px 7% 120px); background: #2F3B31; color: #F3ECE0; font-family: 'Manrope', sans-serif; -webkit-font-smoothing: var(--s-fs, auto); -moz-osx-font-smoothing: var(--s-mfs, auto);">
   <div data-rosewrap="" aria-hidden="true" style="position: absolute; left: var(--r-l, -110px); right: var(--r-r, auto); top: var(--r-t, auto); bottom: var(--r-b, -250px); width: var(--r-w, 260px); z-index: 0; pointer-events: none;">
     <div data-s="rose" style="width: 100%;">
       <img decoding="async" data-rose="" src="assets/flower-01-rose.webp" alt="" style="display: block; width: 100%; height: auto; transform: rotate(var(--r-a, 35deg)); filter: var(--r-f, blur(8px) brightness(0.85)); user-select: none;">
     </div>
   </div>
 
-  <div style="position: relative; z-index: 2;">
-    <div data-s="up" data-t="0" style="font-weight: 500; font-size: 12px; letter-spacing: 0.2em; color: #B9BFB3; line-height: 1.3;">БЫВАЕТ ПО-РАЗНОМУ</div>
-    <h2 id="sit-h" style="margin: var(--s-hm, 22px) 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: var(--s-h2, clamp(52px, 4.8vw, 70px)); line-height: var(--s-hlh, 1.05); letter-spacing: -0.005em; color: #F3ECE0;">
+  <div style="position: relative; z-index: 2; text-align: var(--s-hta, left);">
+    <div data-s="up" data-t="0" style="font-weight: 500; font-size: var(--s-ef, 12px); letter-spacing: var(--s-el, 0.2em); padding-left: var(--s-epl, 0px); color: var(--s-ec, #B9BFB3); line-height: 1.3;">БЫВАЕТ ПО-РАЗНОМУ</div>
+    <h2 id="sit-h" style="margin: var(--s-hm, 22px) 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: var(--s-h2, clamp(52px, 4.8vw, 70px)); line-height: var(--s-hlh, 1.05); letter-spacing: var(--s-hls, -0.005em); color: var(--s-hc, #F3ECE0);">
       <span data-s="line" data-t="100" style="display: block;">Каждый букет</span>
       <span data-s="line" data-t="200" style="display: block; padding-bottom: 0.06em;">начинается<span style="display: var(--s-dski, inline);"> </span><span style="display: var(--s-mobb, inline);">с <em style="font-style: italic; font-weight: 300; color: #D9A79C;">истории</em></span></span>
     </h2>
+    <p data-s="up" data-t="300" style="display: var(--s-mob, none); margin: 14px 0 0; font-size: 15px; line-height: 1.6; color: #B9BFB3;">Выберите ту, что похожа на вашу</p>
   </div>
   <div data-s="up" data-t="300" data-spills="" role="tablist" aria-label="Ситуации" style="position: relative; z-index: 2; display: var(--s-dskf, flex); flex-wrap: wrap; gap: 10px; margin-top: 40px;" onMouseEnter="{{ sitHoverIn }}" onMouseLeave="{{ sitHoverOut }}">
     <button type="button" role="tab" data-spill="0" aria-selected="true" onClick="{{ sitPill }}" style="position: relative; overflow: hidden; display: flex; align-items: center; gap: 8px; height: 44px; padding: 0 20px; border-radius: 22px; border: 1px solid #F3ECE0; background: #F3ECE0; color: #2F3B31; font-family: 'Manrope', sans-serif; font-weight: 500; font-size: 15px; white-space: nowrap; cursor: pointer; transition: background-color 300ms ease, color 300ms ease, border-color 300ms ease;"><span style="font-size: 12px; opacity: 0.5;">01</span>В последний момент<span data-spprog="" aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: rgba(47,59,49,0.3); transform: scaleX(0); transform-origin: 0 50%;"></span></button>
@@ -196,7 +197,7 @@ button{font:inherit}
     <button type="button" role="tab" data-spill="3" aria-selected="false" onClick="{{ sitPill }}" style="position: relative; overflow: hidden; display: flex; align-items: center; gap: 8px; height: 44px; padding: 0 20px; border-radius: 22px; border: 1px solid rgba(243,236,224,0.25); background: transparent; color: rgba(243,236,224,0.7); font-family: 'Manrope', sans-serif; font-weight: 500; font-size: 15px; white-space: nowrap; cursor: pointer; transition: background-color 300ms ease, color 300ms ease, border-color 300ms ease;"><span style="font-size: 12px; opacity: 0.5;">04</span>Хочется себе<span data-spprog="" aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: rgba(47,59,49,0.3); transform: scaleX(0); transform-origin: 0 50%;"></span></button>
     <button type="button" role="tab" data-spill="4" aria-selected="false" onClick="{{ sitPill }}" style="position: relative; overflow: hidden; display: flex; align-items: center; gap: 8px; height: 44px; padding: 0 20px; border-radius: 22px; border: 1px solid rgba(243,236,224,0.25); background: transparent; color: rgba(243,236,224,0.7); font-family: 'Manrope', sans-serif; font-weight: 500; font-size: 15px; white-space: nowrap; cursor: pointer; transition: background-color 300ms ease, color 300ms ease, border-color 300ms ease;"><span style="font-size: 12px; opacity: 0.5;">05</span>Учителю от ребёнка<span data-spprog="" aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; height: 2px; background: rgba(47,59,49,0.3); transform: scaleX(0); transform-origin: 0 50%;"></span></button>
   </div>
-  <div data-s="up" data-t="400" data-scard="" aria-live="polite" onMouseEnter="{{ sitHoverIn }}" onMouseLeave="{{ sitHoverOut }}" onPointerDown="{{ sitPDown }}" onPointerUp="{{ sitPUp }}" onPointerCancel="{{ sitPCancel }}" style="position: relative; z-index: 2; margin-top: var(--s-cm, 56px); display: grid; grid-template-columns: var(--s-cols, minmax(0, 52fr) minmax(0, 48fr)); grid-template-areas: var(--s-areas, 'meta obj' 'title obj' 'ans obj' 'act obj'); grid-template-rows: var(--s-rows, auto auto auto auto); align-content: center; column-gap: 4%; box-sizing: border-box; min-height: var(--s-cmh, 0px); background: var(--s-cbg, transparent); border-radius: var(--s-crad, 0px); padding: var(--s-cpad, 0px); touch-action: pan-y; -webkit-user-select: var(--s-us, auto); user-select: var(--s-us, auto);">
+  <div data-s="up" data-t="400" data-scard="" aria-live="polite" onMouseEnter="{{ sitHoverIn }}" onMouseLeave="{{ sitHoverOut }}" onPointerDown="{{ sitPDown }}" onPointerUp="{{ sitPUp }}" onPointerCancel="{{ sitPCancel }}" style="position: relative; z-index: 2; margin-top: var(--s-cm, 56px); display: var(--s-cdsp, grid); grid-template-columns: var(--s-cols, minmax(0, 52fr) minmax(0, 48fr)); grid-template-areas: var(--s-areas, 'meta obj' 'title obj' 'ans obj' 'act obj'); grid-template-rows: var(--s-rows, auto auto auto auto); align-content: center; column-gap: 4%; box-sizing: border-box; min-height: var(--s-cmh, 0px); background: var(--s-cbg, transparent); border-radius: var(--s-crad, 0px); padding: var(--s-cpad, 0px); touch-action: pan-y; -webkit-user-select: var(--s-us, auto); user-select: var(--s-us, auto);">
     <div data-sbars="" aria-hidden="true" style="grid-area: bars; display: var(--s-mobf, none); gap: 4px; margin-bottom: 14px;"><span style="position: relative; flex: 1; height: 2px; border-radius: 1px; background: rgba(243,236,224,0.2); overflow: hidden;"><span data-sbar="" style="position: absolute; inset: 0; background: rgba(243,236,224,0.7); transform: scaleX(0); transform-origin: 0 50%;"></span></span><span style="position: relative; flex: 1; height: 2px; border-radius: 1px; background: rgba(243,236,224,0.2); overflow: hidden;"><span data-sbar="" style="position: absolute; inset: 0; background: rgba(243,236,224,0.7); transform: scaleX(0); transform-origin: 0 50%;"></span></span><span style="position: relative; flex: 1; height: 2px; border-radius: 1px; background: rgba(243,236,224,0.2); overflow: hidden;"><span data-sbar="" style="position: absolute; inset: 0; background: rgba(243,236,224,0.7); transform: scaleX(0); transform-origin: 0 50%;"></span></span><span style="position: relative; flex: 1; height: 2px; border-radius: 1px; background: rgba(243,236,224,0.2); overflow: hidden;"><span data-sbar="" style="position: absolute; inset: 0; background: rgba(243,236,224,0.7); transform: scaleX(0); transform-origin: 0 50%;"></span></span><span style="position: relative; flex: 1; height: 2px; border-radius: 1px; background: rgba(243,236,224,0.2); overflow: hidden;"><span data-sbar="" style="position: absolute; inset: 0; background: rgba(243,236,224,0.7); transform: scaleX(0); transform-origin: 0 50%;"></span></span></div>
     <div style="grid-area: meta; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; align-self: end;"><span data-scount="" style="font-weight: 500; font-size: var(--s-cf, 12px); letter-spacing: 0.2em; color: #D9A79C;">01 / 05</span><span data-sshort="" style="display: var(--s-mobi, none); font-weight: 500; font-size: 12px; color: #B9BFB3;">В последний момент</span></div>
     <div data-sobjs="" style="grid-area: obj; position: relative; height: var(--s-oh, 380px); margin: var(--s-om, 0px); pointer-events: none;">
@@ -211,8 +212,85 @@ button{font:inherit}
     <p data-sans="" style="grid-area: ans; margin: var(--s-am, 22px 0 0); max-width: 480px; min-height: var(--s-amh, 0px); font-size: var(--s-af, 18px); line-height: 1.6; color: #B9BFB3; text-wrap: pretty;">Так бывает с каждым. Напишите нам — соберём букет сразу и привезём по Парнасу от 30 минут. Перед отправкой пришлём фото, чтобы на душе было спокойно.</p>
     <div style="grid-area: act; margin-top: var(--s-actm, 32px); align-self: var(--s-acta, start);"><a data-sact="" href="#" onClick="{{ sitAct }}" style="display: inline-flex; align-items: center; height: var(--s-bh, 52px); padding: var(--s-bp, 0 28px); box-sizing: border-box; border-radius: 26px; background: var(--s-bbg, #F3ECE0); color: var(--s-bc, #2F3B31); font-family: 'Manrope', sans-serif; font-weight: 500; font-size: 15px; text-decoration: var(--s-btd, none); text-decoration-thickness: 1px; text-underline-offset: 4px; transition: background-color 200ms ease;" style-hover="background: var(--s-bhv, #E9E0D2); color: var(--s-bc, #2F3B31);">Написать флористу</a></div>
   </div>
-  <div data-s="up" data-t="900" style="position: relative; z-index: 2; margin-top: var(--s-bm, 56px); display: flex; flex-wrap: wrap; flex-direction: var(--s-cdir, row); align-items: var(--s-cai, baseline); gap: var(--s-cg, 6px 16px);"><span style="font-size: var(--s-bf, 16px); line-height: 1.5; color: #B9BFB3;">Ваш случай другой? Расскажите — придумаем вместе.</span><button type="button" data-trigger="" onClick="{{ openCard }}" style="padding: 6px 0; border: none; background: none; cursor: pointer; font-family: 'Manrope', sans-serif; font-weight: 500; font-size: 15px; line-height: 1.5; color: #F3ECE0; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px;">Написать нам →</button></div>
+  <div data-scloud="" style="display: var(--s-mob, none); position: relative; z-index: 2; margin-top: 36px; height: calc(640px * var(--sk, 1));">
+    <button type="button" data-sc="0" aria-label="Вспомнили о дате в последний момент" onClick="{{ sitOpen }}" onPointerDown="{{ scDown }}" onPointerUp="{{ scUp }}" onPointerLeave="{{ scUp }}" onPointerCancel="{{ scUp }}" style="position: absolute; left: 0; top: calc(10px * var(--sk, 1)); width: calc(150px * var(--sk, 1)); padding: 0; margin: 0; border: none; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; -webkit-tap-highlight-color: transparent;">
+      <span data-scin="" style="display: block;">
+        <span data-scdisc="" style="position: relative; display: block; flex: none; width: calc(150px * var(--sk, 1)); height: calc(150px * var(--sk, 1));">
+          <span aria-hidden="true" style="position: absolute; inset: 0; border-radius: 50%; background: radial-gradient(circle at 50% 38%, #3E4C40 0, #36443A 70%); box-shadow: inset 0 0 0 1px rgba(243,236,224,0.06);"></span>
+          <span data-scobj="" aria-hidden="true" style="position: absolute; left: -10%; right: -10%; bottom: 14%; height: 90%;"><img src="assets/obj-clock.webp" alt="" loading="lazy" decoding="async" draggable="false" style="display: block; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; user-select: none;"></span>
+          <span aria-hidden="true" style="position: absolute; left: calc(88% - 15px); top: calc(14% - 15px); width: 30px; height: 30px; box-sizing: border-box; border-radius: 50%; border: 1px solid rgba(243,236,224,0.35); background: #2F3B31;"><span style="position: absolute; left: 50%; top: 50%; width: 12px; height: 1px; margin: -0.5px 0 0 -6px; background: #F3ECE0;"></span><span style="position: absolute; left: 50%; top: 50%; width: 1px; height: 12px; margin: -6px 0 0 -0.5px; background: #F3ECE0;"></span></span>
+        </span>
+        <span style="display: block; margin-top: 12px;"><span style="display: block; font-weight: 500; font-size: 11px; line-height: 1.3; letter-spacing: 0.2em; color: #D9A79C;">01</span><span style="display: block; margin-top: 4px; font-weight: 400; font-size: 13px; line-height: 1.35; color: #E6DED1;">В последний момент</span></span>
+      </span>
+    </button>
+    <button type="button" data-sc="1" aria-label="Заказываете у нас впервые" onClick="{{ sitOpen }}" onPointerDown="{{ scDown }}" onPointerUp="{{ scUp }}" onPointerLeave="{{ scUp }}" onPointerCancel="{{ scUp }}" style="position: absolute; right: 0; top: calc(84px * var(--sk, 1)); width: calc(172px * var(--sk, 1)); padding: 0; margin: 0; border: none; background: none; color: inherit; font: inherit; text-align: right; cursor: pointer; -webkit-tap-highlight-color: transparent;">
+      <span data-scin="" style="display: block;">
+        <span data-scdisc="" style="position: relative; display: block; flex: none; width: calc(172px * var(--sk, 1)); height: calc(172px * var(--sk, 1));">
+          <span aria-hidden="true" style="position: absolute; inset: 0; border-radius: 50%; background: radial-gradient(circle at 50% 38%, #3E4C40 0, #36443A 70%); box-shadow: inset 0 0 0 1px rgba(243,236,224,0.06);"></span>
+          <span data-scobj="" aria-hidden="true" style="position: absolute; left: -10%; right: -10%; bottom: 14%; height: 84%;"><img src="assets/obj-instant-photo.webp" alt="" loading="lazy" decoding="async" draggable="false" style="display: block; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; user-select: none;"></span>
+          <span aria-hidden="true" style="position: absolute; left: calc(12% - 15px); top: calc(14% - 15px); width: 30px; height: 30px; box-sizing: border-box; border-radius: 50%; border: 1px solid rgba(243,236,224,0.35); background: #2F3B31;"><span style="position: absolute; left: 50%; top: 50%; width: 12px; height: 1px; margin: -0.5px 0 0 -6px; background: #F3ECE0;"></span><span style="position: absolute; left: 50%; top: 50%; width: 1px; height: 12px; margin: -6px 0 0 -0.5px; background: #F3ECE0;"></span></span>
+        </span>
+        <span style="display: block; margin-top: 12px;"><span style="display: block; font-weight: 500; font-size: 11px; line-height: 1.3; letter-spacing: 0.2em; color: #D9A79C; margin-right: -0.2em;">02</span><span style="display: block; margin-top: 4px; font-weight: 400; font-size: 13px; line-height: 1.35; color: #E6DED1;">Заказываю впервые</span></span>
+      </span>
+    </button>
+    <button type="button" data-sc="2" aria-label="Не разбираетесь в цветах" onClick="{{ sitOpen }}" onPointerDown="{{ scDown }}" onPointerUp="{{ scUp }}" onPointerLeave="{{ scUp }}" onPointerCancel="{{ scUp }}" style="position: absolute; left: calc(26px * var(--sk, 1)); top: calc(250px * var(--sk, 1)); width: calc(128px * var(--sk, 1)); padding: 0; margin: 0; border: none; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; -webkit-tap-highlight-color: transparent;">
+      <span data-scin="" style="display: block;">
+        <span data-scdisc="" style="position: relative; display: block; flex: none; width: calc(128px * var(--sk, 1)); height: calc(128px * var(--sk, 1));">
+          <span aria-hidden="true" style="position: absolute; inset: 0; border-radius: 50%; background: radial-gradient(circle at 50% 38%, #3E4C40 0, #36443A 70%); box-shadow: inset 0 0 0 1px rgba(243,236,224,0.06);"></span>
+          <span data-scobj="" aria-hidden="true" style="position: absolute; left: -10%; right: -10%; bottom: 14%; height: 70%;"><img src="assets/obj-shears.webp" alt="" loading="lazy" decoding="async" draggable="false" style="display: block; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; user-select: none;"></span>
+          <span aria-hidden="true" style="position: absolute; left: calc(88% - 15px); top: calc(14% - 15px); width: 30px; height: 30px; box-sizing: border-box; border-radius: 50%; border: 1px solid rgba(243,236,224,0.35); background: #2F3B31;"><span style="position: absolute; left: 50%; top: 50%; width: 12px; height: 1px; margin: -0.5px 0 0 -6px; background: #F3ECE0;"></span><span style="position: absolute; left: 50%; top: 50%; width: 1px; height: 12px; margin: -6px 0 0 -0.5px; background: #F3ECE0;"></span></span>
+        </span>
+        <span style="display: block; margin-top: 12px;"><span style="display: block; font-weight: 500; font-size: 11px; line-height: 1.3; letter-spacing: 0.2em; color: #D9A79C;">03</span><span style="display: block; margin-top: 4px; font-weight: 400; font-size: 13px; line-height: 1.35; color: #E6DED1;">Не разбираюсь<br>в цветах</span></span>
+      </span>
+    </button>
+    <button type="button" data-sc="3" aria-label="Хочется цветов — просто так, себе" onClick="{{ sitOpen }}" onPointerDown="{{ scDown }}" onPointerUp="{{ scUp }}" onPointerLeave="{{ scUp }}" onPointerCancel="{{ scUp }}" style="position: absolute; right: calc(22px * var(--sk, 1)); top: calc(340px * var(--sk, 1)); width: calc(140px * var(--sk, 1)); padding: 0; margin: 0; border: none; background: none; color: inherit; font: inherit; text-align: right; cursor: pointer; -webkit-tap-highlight-color: transparent;">
+      <span data-scin="" style="display: block;">
+        <span data-scdisc="" style="position: relative; display: block; flex: none; width: calc(140px * var(--sk, 1)); height: calc(140px * var(--sk, 1));">
+          <span aria-hidden="true" style="position: absolute; inset: 0; border-radius: 50%; background: radial-gradient(circle at 50% 38%, #3E4C40 0, #36443A 70%); box-shadow: inset 0 0 0 1px rgba(243,236,224,0.06);"></span>
+          <span data-scobj="" aria-hidden="true" style="position: absolute; left: -10%; right: -10%; bottom: 14%; height: 90%;"><img src="assets/obj-vase.webp" alt="" loading="lazy" decoding="async" draggable="false" style="display: block; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; user-select: none;"></span>
+          <span aria-hidden="true" style="position: absolute; left: calc(12% - 15px); top: calc(14% - 15px); width: 30px; height: 30px; box-sizing: border-box; border-radius: 50%; border: 1px solid rgba(243,236,224,0.35); background: #2F3B31;"><span style="position: absolute; left: 50%; top: 50%; width: 12px; height: 1px; margin: -0.5px 0 0 -6px; background: #F3ECE0;"></span><span style="position: absolute; left: 50%; top: 50%; width: 1px; height: 12px; margin: -6px 0 0 -0.5px; background: #F3ECE0;"></span></span>
+        </span>
+        <span style="display: block; margin-top: 12px;"><span style="display: block; font-weight: 500; font-size: 11px; line-height: 1.3; letter-spacing: 0.2em; color: #D9A79C; margin-right: -0.2em;">04</span><span style="display: block; margin-top: 4px; font-weight: 400; font-size: 13px; line-height: 1.35; color: #E6DED1;">Хочется себе</span></span>
+      </span>
+    </button>
+    <button type="button" data-sc="4" aria-label="Букет учителю — от ребёнка" onClick="{{ sitOpen }}" onPointerDown="{{ scDown }}" onPointerUp="{{ scUp }}" onPointerLeave="{{ scUp }}" onPointerCancel="{{ scUp }}" style="position: absolute; left: 0; top: calc(470px * var(--sk, 1)); padding: 0; margin: 0; border: none; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; -webkit-tap-highlight-color: transparent;">
+      <span data-scin="" style="display: flex; align-items: flex-start; gap: calc(10px * var(--sk, 1));">
+        <span data-scdisc="" style="position: relative; display: block; flex: none; width: calc(136px * var(--sk, 1)); height: calc(136px * var(--sk, 1));">
+          <span aria-hidden="true" style="position: absolute; inset: 0; border-radius: 50%; background: radial-gradient(circle at 50% 38%, #3E4C40 0, #36443A 70%); box-shadow: inset 0 0 0 1px rgba(243,236,224,0.06);"></span>
+          <span data-scobj="" aria-hidden="true" style="position: absolute; left: -10%; right: -10%; bottom: 14%; height: 82%;"><img src="assets/obj-pencils.webp" alt="" loading="lazy" decoding="async" draggable="false" style="display: block; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; user-select: none;"></span>
+          <span aria-hidden="true" style="position: absolute; left: calc(88% - 15px); top: calc(14% - 15px); width: 30px; height: 30px; box-sizing: border-box; border-radius: 50%; border: 1px solid rgba(243,236,224,0.35); background: #2F3B31;"><span style="position: absolute; left: 50%; top: 50%; width: 12px; height: 1px; margin: -0.5px 0 0 -6px; background: #F3ECE0;"></span><span style="position: absolute; left: 50%; top: 50%; width: 1px; height: 12px; margin: -6px 0 0 -0.5px; background: #F3ECE0;"></span></span>
+        </span>
+        <span style="display: block; margin-top: calc(84px * var(--sk, 1));"><span style="display: block; font-weight: 500; font-size: 11px; line-height: 1.3; letter-spacing: 0.2em; color: #D9A79C;">05</span><span style="display: block; margin-top: 4px; font-weight: 400; font-size: 13px; line-height: 1.35; color: #E6DED1;">Учителю<br>от ребёнка</span></span>
+      </span>
+    </button>
+  </div>
+  <div data-s="up" data-t="900" style="position: relative; z-index: 2; margin-top: var(--s-bm, 56px); display: var(--s-bdsp, flex); flex-wrap: wrap; flex-direction: var(--s-cdir, row); align-items: var(--s-cai, baseline); gap: var(--s-cg, 6px 16px);"><span style="font-size: var(--s-bf, 16px); line-height: 1.5; color: #B9BFB3;">Ваш случай другой? Расскажите — придумаем вместе.</span><button type="button" data-trigger="" onClick="{{ openCard }}" style="padding: 6px 0; border: none; background: none; cursor: pointer; font-family: 'Manrope', sans-serif; font-weight: 500; font-size: 15px; line-height: 1.5; color: #F3ECE0; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px;">Написать нам →</button></div>
+  <div data-s="up" data-t="700" style="display: var(--s-mob, none); position: relative; z-index: 2; margin-top: 28px; text-align: center;">
+    <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #B9BFB3;">Ваш случай другой? Расскажите —<br>придумаем вместе.</p>
+    <button type="button" data-trigger="" onClick="{{ openCard }}" style="margin-top: -2px; padding: 10px 0; border: none; background: none; cursor: pointer; font-family: 'Manrope', sans-serif; font-weight: 500; font-size: 15px; line-height: 1.6; color: #F3ECE0; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px;">Написать нам →</button>
+  </div>
 </section>
+<div data-sback="" aria-hidden="true" onClick="{{ sheetClose }}" style="display: none; position: fixed; inset: 0; z-index: 60; background: rgba(20,26,22,0.5); opacity: 0; touch-action: none;"></div>
+<div data-sheet="" role="dialog" aria-modal="true" aria-labelledby="sit-sh-t" onKeyDown="{{ sheetKey }}" style="display: none; position: fixed; left: 0; right: 0; bottom: 0; z-index: 61; font-family: 'Manrope', sans-serif; color: #3B4636;">
+  <div aria-hidden="true" style="position: absolute; left: 0; right: 0; top: 100%; height: 480px; background: #FBF7F0;"></div>
+  <div data-shscroll="" style="position: relative; box-sizing: border-box; max-height: var(--sh-mh, 90vh); overflow-y: auto; overscroll-behavior: contain; padding: 10px 22px calc(28px + env(safe-area-inset-bottom)); background: #FBF7F0; border-radius: 28px 28px 0 0; box-shadow: 0 -20px 60px rgba(47,59,49,0.14);">
+    <div aria-hidden="true" style="width: 36px; height: 4px; margin: 0 auto; border-radius: 2px; background: rgba(59,70,54,0.18);"></div>
+    <div style="margin-top: 18px; height: 16px; display: flex; justify-content: space-between; align-items: center;">
+      <span data-shnum="" style="font-weight: 500; font-size: 11px; line-height: 1; letter-spacing: 0.2em; color: #B97F76;">01 / 05</span>
+      <button type="button" aria-label="Закрыть" onClick="{{ sheetClose }}" style="position: relative; flex: none; width: 44px; height: 44px; margin-right: -14px; padding: 0; border: none; background: none; cursor: pointer; -webkit-tap-highlight-color: transparent;"><span aria-hidden="true" style="position: absolute; left: 50%; top: 50%; width: 22px; height: 1px; margin: -0.5px 0 0 -11px; background: #3B4636; transform: rotate(45deg);"></span><span aria-hidden="true" style="position: absolute; left: 50%; top: 50%; width: 22px; height: 1px; margin: -0.5px 0 0 -11px; background: #3B4636; transform: rotate(-45deg);"></span></button>
+    </div>
+    <div data-shswap="">
+      <div style="position: relative; width: 170px; height: 170px; margin-top: 14px; margin-left: auto; margin-right: auto;">
+        <div aria-hidden="true" style="position: absolute; inset: 0; border-radius: 50%; background: #EFE7DA;"></div>
+        <div data-shobj="" aria-hidden="true" style="position: absolute; left: -10%; right: -10%; bottom: 12%; height: 94%;"><img data-shimg="" src="assets/obj-clock.webp" alt="" decoding="async" draggable="false" style="display: block; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; user-select: none;"></div>
+      </div>
+      <h3 id="sit-sh-t" data-shtitle="" tabindex="-1" style="margin: 22px 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 30px; line-height: 1.12; color: #3B4636; text-align: center; text-wrap: balance; outline: none;">Вспомнили о дате в последний момент</h3>
+      <p data-shans="" style="margin: 14px auto 0; max-width: 322px; font-size: 15px; line-height: 1.65; color: #6B6A5C; text-align: center; text-wrap: pretty;">Так бывает с каждым. Напишите нам — соберём букет сразу и привезём по Парнасу от 30 минут. Перед отправкой пришлём фото, чтобы на душе было спокойно.</p>
+      <button type="button" data-shact="" onClick="{{ sheetAct }}" style="display: block; width: 100%; height: 52px; margin-top: 24px; padding: 0 20px; border: none; border-radius: 26px; background: #3B4636; color: #F3ECE0; font-family: 'Manrope', sans-serif; font-weight: 500; font-size: 15px; cursor: pointer; -webkit-tap-highlight-color: transparent;">Написать флористу</button>
+    </div>
+    <div style="margin-top: 6px; text-align: center;"><button type="button" onClick="{{ sheetNext }}" style="padding: 10px 0; border: none; background: none; cursor: pointer; font-family: 'Manrope', sans-serif; font-weight: 500; font-size: 15px; line-height: 1.6; color: #3B4636; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; -webkit-tap-highlight-color: transparent;">Следующая история →</button></div>
+  </div>
+</div>
 <section id="care" ref="{{ careRef }}" data-screen-label="Обещания" aria-labelledby="care-h" style="position: relative; overflow: hidden; min-height: 110vh; box-sizing: border-box; padding: var(--c-pad, 110px 7% 96px); background: #F3ECE0; color: #3B4636; font-family: 'Manrope', system-ui, sans-serif; display: flex; flex-direction: column; align-items: center;">
 
   <div data-near="" aria-hidden="true" style="position: absolute; left: -46px; bottom: -36px; width: var(--c-n1, 180px); height: var(--c-n1, 180px); z-index: 4; pointer-events: none; display: var(--c-dsk, block);">
@@ -409,17 +487,17 @@ button{font:inherit}
     <div role="status" data-toast="" style="position: fixed; z-index: 60; left: 50%; bottom: 28px; transform: translateX(-50%); max-width: calc(100vw - 32px); box-sizing: border-box; padding: 14px 20px; border-radius: 16px; background: #3B4636; color: #F3ECE0; font-family: 'Manrope', sans-serif; font-size: 14px; line-height: 1.4; text-align: center; box-shadow: 0 12px 30px rgba(0,0,0,0.18);">Текст заказа скопирован — вставьте его в чат</div>
   </sc-if>
 </section>
-<section id="occasions" ref="{{ occRef }}" data-screen-label="Подборки" aria-labelledby="occ-h" style="position: relative; overflow: hidden; min-height: max(70vh, 620px); box-sizing: border-box; padding: var(--o-pad, 88px 0 72px); background: #2F3B31; color: #F3ECE0; font-family: 'Manrope', system-ui, sans-serif;">
-  <div data-orosewrap="" aria-hidden="true" style="position: absolute; right: var(--o-rr, -70px); top: var(--o-rt, 20px); height: var(--o-rh, 280px); aspect-ratio: 95 / 242; z-index: 1; pointer-events: none;">
+<section id="occasions" ref="{{ occRef }}" data-screen-label="Подборки" aria-labelledby="occ-h" style="position: relative; overflow: hidden; min-height: var(--o-mh, max(70vh, 620px)); box-sizing: border-box; padding: var(--o-pad, 88px 0 72px); background: #2F3B31; color: #F3ECE0; font-family: 'Manrope', system-ui, sans-serif; -webkit-font-smoothing: var(--o-fs, auto); -moz-osx-font-smoothing: var(--o-mfs, auto);">
+  <div data-orosewrap="" aria-hidden="true" style="position: absolute; left: var(--o-rl, auto); right: var(--o-rr, -70px); top: var(--o-rt, 20px); height: var(--o-rh, 280px); aspect-ratio: 95 / 242; z-index: 1; pointer-events: none;">
     <div data-oroin="" style="width: 100%; height: 100%;"><div data-orofloat="" style="width: 100%; height: 100%;">
-      <img loading="lazy" decoding="async" data-orose="" src="assets/flower-04-spray-rose.webp" alt="" style="display: block; width: 100%; height: 100%; object-fit: contain; transform: rotate(40deg); filter: var(--o-rf, blur(4px)); user-select: none;">
+      <img loading="lazy" decoding="async" data-orose="" src="assets/flower-04-spray-rose.webp" alt="" style="display: block; width: 100%; height: 100%; object-fit: contain; transform: rotate(var(--o-ra, 40deg)); filter: var(--o-rf, blur(4px)); user-select: none;">
     </div></div>
   </div>
 
-  <div style="position: relative; z-index: 2; padding: var(--o-hpad, 0 15% 0 7%); display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 40px;">
-    <div style="min-width: 0;">
-      <div data-o="up" data-t="0" style="font-weight: 500; font-size: 12px; letter-spacing: 0.2em; color: #B9BFB3; line-height: 1.3;">ПОДБОРКИ</div>
-      <h2 id="occ-h" data-o="up" data-t="100" style="margin: var(--o-hm, 18px) 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: var(--o-h2, clamp(48px, 4.3vw, 62px)); line-height: var(--o-hlh, 1.05); letter-spacing: -0.005em; color: #F3ECE0;">Подберём<span style="display: var(--o-dski, inline);"> </span><span style="display: var(--o-mobb, inline);">по <em style="font-style: italic; font-weight: 300; color: #D9A79C;">поводу</em></span></h2>
+  <div style="position: relative; z-index: 2; padding: var(--o-hpad, 0 15% 0 7%); display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: var(--o-hjc, space-between); gap: 20px 40px;">
+    <div style="min-width: 0; text-align: var(--o-hta, left);">
+      <div data-o="up" data-t="0" style="font-weight: 500; font-size: var(--o-ef, 12px); letter-spacing: var(--o-el, 0.2em); padding-left: var(--o-epl, 0px); color: var(--o-ec, #B9BFB3); line-height: 1.3;">ПОДБОРКИ</div>
+      <h2 id="occ-h" data-o="up" data-t="100" style="margin: var(--o-hm, 18px) 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: var(--o-h2, clamp(48px, 4.3vw, 62px)); line-height: var(--o-hlh, 1.05); letter-spacing: var(--o-hls, -0.005em); color: var(--o-hc, #F3ECE0); white-space: var(--o-hws, normal);">Подберём<span style="display: var(--o-dski, inline);"> </span><span style="display: var(--o-mobb, inline);">по <em style="font-style: italic; font-weight: 300; color: var(--o-acc, #D9A79C);">поводу</em></span></h2>
     </div>
     <div data-o="up" data-t="200" style="display: var(--o-dsk, flex); align-items: center; gap: 20px; padding-bottom: 6px;">
       <span style="font-size: 15px; color: #B9BFB3; white-space: nowrap;">Тяните ленту или листайте →</span>
@@ -506,36 +584,36 @@ button{font:inherit}
   <div aria-hidden="true" style="position: relative; z-index: 2; display: var(--o-trk, block); margin: 24px var(--o-side, 7%) 0; height: 1px; background: rgba(243,236,224,0.15);">
     <div data-oprog="" style="position: absolute; left: 0; top: 0; bottom: 0; width: 100%; background: #D9A79C; transform-origin: 0 50%; transform: scaleX(0.3);"></div>
   </div>
-  <div data-omenu="" style="position: relative; z-index: 2; display: var(--o-mmenu, none); flex-direction: column; margin: 32px 22px 0; border-bottom: 1px solid rgba(243,236,224,0.15);">
-    <a href="#catalog" data-omrow="" data-go="tab:Сборные" onClick="{{ occClick }}" onPointerDown="{{ occMDown }}" onPointerUp="{{ occMUp }}" onPointerLeave="{{ occMUp }}" onPointerCancel="{{ occMUp }}" style="display: grid; grid-template-columns: 88px minmax(0, 1fr) 20px; align-items: center; gap: 16px; margin: 0; padding: 16px 0; border-top: 1px solid rgba(243,236,224,0.15); border-radius: 0; color: #F3ECE0; text-decoration: none; -webkit-tap-highlight-color: transparent; transition: background-color 300ms ease;">
-      <span style="position: relative; display: block; width: 88px; height: 88px;"><span aria-hidden="true" style="position: absolute; left: 22%; right: 22%; bottom: 2px; height: 8px; border-radius: 50%; background: radial-gradient(ellipse at center, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0) 70%);"></span><span data-omlift="" style="position: absolute; inset: 0; transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1);"><span data-omobj="" style="display: block; width: 100%; height: 100%;"><img loading="lazy" decoding="async" src="assets/catalog-03.webp" alt="" style="display: block; width: 100%; height: 100%; object-fit: contain; transform: rotate(-4deg); user-select: none;"></span></span></span>
-      <span style="min-width: 0; display: flex; flex-direction: column;"><span style="font-family: 'Manrope', sans-serif; font-size: 12px; line-height: 1.3; color: #B9BFB3;">01</span><span style="margin-top: 4px; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 28px; line-height: 1.05; color: #F3ECE0;">Маме</span><span style="margin-top: 6px; font-family: 'Manrope', sans-serif; font-size: 14px; line-height: 1.45; color: #B9BFB3; text-wrap: pretty;">Нежные и пышные — как её объятия</span></span>
-      <span data-omarr="" aria-hidden="true" style="font-size: 20px; line-height: 1; color: rgba(243,236,224,0.6); transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1);">→</span>
+  <div data-omenu="" style="position: relative; z-index: 2; display: var(--o-mmenu, none); flex-direction: column; margin: 40px 22px 0; border-bottom: 1px solid rgba(243,236,224,0.10);">
+    <a href="#catalog" data-omrow="" data-go="tab:Сборные" onClick="{{ occClick }}" onPointerDown="{{ occMDown }}" onPointerLeave="{{ occMUp }}" onPointerCancel="{{ occMUp }}" style="display: flex; align-items: center; gap: 18px; margin: 0; padding: 18px 0; border-top: 1px solid rgba(243,236,224,0.10); border-radius: 0; color: #EDE5D8; text-decoration: none; -webkit-tap-highlight-color: transparent;">
+      <span aria-hidden="true" style="position: relative; display: block; flex: none; width: 88px; height: 112px; border-radius: 44px 44px 0 0; background: radial-gradient(ellipse at 50% 30%, #3E4C40 0, #36443A 75%); box-shadow: inset 0 0 0 1px rgba(243,236,224,0.06);"><span data-omlift="" style="position: absolute; left: 2px; bottom: 6px; width: 84px; height: 112px; transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1);"><span data-omfloat="" style="display: block; width: 100%; height: 100%;"><span data-omobj="" style="display: block; width: 100%; height: 100%;"><img loading="lazy" decoding="async" src="assets/catalog-03.webp" alt="" draggable="false" style="display: block; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; user-select: none;"></span></span></span></span>
+      <span style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column;"><span style="font-family: 'Manrope', sans-serif; font-weight: 500; font-size: 11px; line-height: 1.3; letter-spacing: 0.2em; color: #D2BC94;">01</span><span style="margin-top: 4px; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 26px; line-height: 1.1; color: #EDE5D8;">Маме</span><span style="margin-top: 6px; font-family: 'Manrope', sans-serif; font-weight: 400; font-size: 13.5px; line-height: 1.5; color: #B9BFB3; text-wrap: pretty;">Нежные и пышные — как её объятия</span></span>
+      <span data-omarr="" aria-hidden="true" style="flex: none; width: 34px; height: 34px; box-sizing: border-box; border-radius: 50%; border: 1px solid rgba(243,236,224,0.28); background: transparent; display: flex; align-items: center; justify-content: center; transition: background-color 200ms ease;"><svg viewBox="0 0 14 14" width="14" height="14"><path d="M1.5 7 H12.5 M8 2.5 L12.5 7 L8 11.5" fill="none" stroke="#EDE5D8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
     </a>
-    <a href="#catalog" data-omrow="" data-go="tab:Монобукеты" onClick="{{ occClick }}" onPointerDown="{{ occMDown }}" onPointerUp="{{ occMUp }}" onPointerLeave="{{ occMUp }}" onPointerCancel="{{ occMUp }}" style="display: grid; grid-template-columns: 88px minmax(0, 1fr) 20px; align-items: center; gap: 16px; margin: 0; padding: 16px 0; border-top: 1px solid rgba(243,236,224,0.15); border-radius: 0; color: #F3ECE0; text-decoration: none; -webkit-tap-highlight-color: transparent; transition: background-color 300ms ease;">
-      <span style="position: relative; display: block; width: 88px; height: 88px;"><span aria-hidden="true" style="position: absolute; left: 22%; right: 22%; bottom: 2px; height: 8px; border-radius: 50%; background: radial-gradient(ellipse at center, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0) 70%);"></span><span data-omlift="" style="position: absolute; inset: 0; transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1);"><span data-omobj="" style="display: block; width: 100%; height: 100%;"><img loading="lazy" decoding="async" src="assets/catalog-08.webp" alt="" style="display: block; width: 100%; height: 100%; object-fit: contain; transform: rotate(4deg); user-select: none;"></span></span></span>
-      <span style="min-width: 0; display: flex; flex-direction: column;"><span style="font-family: 'Manrope', sans-serif; font-size: 12px; line-height: 1.3; color: #B9BFB3;">02</span><span style="margin-top: 4px; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 28px; line-height: 1.05; color: #F3ECE0;">Любимой</span><span style="margin-top: 6px; font-family: 'Manrope', sans-serif; font-size: 14px; line-height: 1.45; color: #B9BFB3; text-wrap: pretty;">Розы, от которых замирает сердце</span></span>
-      <span data-omarr="" aria-hidden="true" style="font-size: 20px; line-height: 1; color: rgba(243,236,224,0.6); transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1);">→</span>
+    <a href="#catalog" data-omrow="" data-go="tab:Монобукеты" onClick="{{ occClick }}" onPointerDown="{{ occMDown }}" onPointerLeave="{{ occMUp }}" onPointerCancel="{{ occMUp }}" style="display: flex; align-items: center; gap: 18px; margin: 0; padding: 18px 0; border-top: 1px solid rgba(243,236,224,0.10); border-radius: 0; color: #EDE5D8; text-decoration: none; -webkit-tap-highlight-color: transparent;">
+      <span aria-hidden="true" style="position: relative; display: block; flex: none; width: 88px; height: 112px; border-radius: 44px 44px 0 0; background: radial-gradient(ellipse at 50% 30%, #3E4C40 0, #36443A 75%); box-shadow: inset 0 0 0 1px rgba(243,236,224,0.06);"><span data-omlift="" style="position: absolute; left: 2px; bottom: 6px; width: 84px; height: 112px; transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1);"><span data-omfloat="" style="display: block; width: 100%; height: 100%;"><span data-omobj="" style="display: block; width: 100%; height: 100%;"><img loading="lazy" decoding="async" src="assets/catalog-08.webp" alt="" draggable="false" style="display: block; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; user-select: none;"></span></span></span></span>
+      <span style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column;"><span style="font-family: 'Manrope', sans-serif; font-weight: 500; font-size: 11px; line-height: 1.3; letter-spacing: 0.2em; color: #D2BC94;">02</span><span style="margin-top: 4px; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 26px; line-height: 1.1; color: #EDE5D8;">Любимой</span><span style="margin-top: 6px; font-family: 'Manrope', sans-serif; font-weight: 400; font-size: 13.5px; line-height: 1.5; color: #B9BFB3; text-wrap: pretty;">Розы, от которых замирает сердце</span></span>
+      <span data-omarr="" aria-hidden="true" style="flex: none; width: 34px; height: 34px; box-sizing: border-box; border-radius: 50%; border: 1px solid rgba(243,236,224,0.28); background: transparent; display: flex; align-items: center; justify-content: center; transition: background-color 200ms ease;"><svg viewBox="0 0 14 14" width="14" height="14"><path d="M1.5 7 H12.5 M8 2.5 L12.5 7 L8 11.5" fill="none" stroke="#EDE5D8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
     </a>
-    <a href="#catalog" data-omrow="" data-go="tab:all" onClick="{{ occClick }}" onPointerDown="{{ occMDown }}" onPointerUp="{{ occMUp }}" onPointerLeave="{{ occMUp }}" onPointerCancel="{{ occMUp }}" style="display: grid; grid-template-columns: 88px minmax(0, 1fr) 20px; align-items: center; gap: 16px; margin: 0; padding: 16px 0; border-top: 1px solid rgba(243,236,224,0.15); border-radius: 0; color: #F3ECE0; text-decoration: none; -webkit-tap-highlight-color: transparent; transition: background-color 300ms ease;">
-      <span style="position: relative; display: block; width: 88px; height: 88px;"><span aria-hidden="true" style="position: absolute; left: 22%; right: 22%; bottom: 2px; height: 8px; border-radius: 50%; background: radial-gradient(ellipse at center, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0) 70%);"></span><span data-omlift="" style="position: absolute; inset: 0; transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1);"><span data-omobj="" style="display: block; width: 100%; height: 100%;"><img loading="lazy" decoding="async" src="assets/catalog-04.webp" alt="" style="display: block; width: 100%; height: 100%; object-fit: contain; transform: rotate(-3deg); user-select: none;"></span></span></span>
-      <span style="min-width: 0; display: flex; flex-direction: column;"><span style="font-family: 'Manrope', sans-serif; font-size: 12px; line-height: 1.3; color: #B9BFB3;">03</span><span style="margin-top: 4px; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 28px; line-height: 1.05; color: #F3ECE0;">На день рождения</span><span style="margin-top: 6px; font-family: 'Manrope', sans-serif; font-size: 14px; line-height: 1.45; color: #B9BFB3; text-wrap: pretty;">Яркие, чтобы праздник начался с порога</span></span>
-      <span data-omarr="" aria-hidden="true" style="font-size: 20px; line-height: 1; color: rgba(243,236,224,0.6); transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1);">→</span>
+    <a href="#catalog" data-omrow="" data-go="tab:all" onClick="{{ occClick }}" onPointerDown="{{ occMDown }}" onPointerLeave="{{ occMUp }}" onPointerCancel="{{ occMUp }}" style="display: flex; align-items: center; gap: 18px; margin: 0; padding: 18px 0; border-top: 1px solid rgba(243,236,224,0.10); border-radius: 0; color: #EDE5D8; text-decoration: none; -webkit-tap-highlight-color: transparent;">
+      <span aria-hidden="true" style="position: relative; display: block; flex: none; width: 88px; height: 112px; border-radius: 44px 44px 0 0; background: radial-gradient(ellipse at 50% 30%, #3E4C40 0, #36443A 75%); box-shadow: inset 0 0 0 1px rgba(243,236,224,0.06);"><span data-omlift="" style="position: absolute; left: 2px; bottom: 6px; width: 84px; height: 112px; transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1);"><span data-omfloat="" style="display: block; width: 100%; height: 100%;"><span data-omobj="" style="display: block; width: 100%; height: 100%;"><img loading="lazy" decoding="async" src="assets/catalog-04.webp" alt="" draggable="false" style="display: block; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; user-select: none;"></span></span></span></span>
+      <span style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column;"><span style="font-family: 'Manrope', sans-serif; font-weight: 500; font-size: 11px; line-height: 1.3; letter-spacing: 0.2em; color: #D2BC94;">03</span><span style="margin-top: 4px; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 26px; line-height: 1.1; color: #EDE5D8;">На день рождения</span><span style="margin-top: 6px; font-family: 'Manrope', sans-serif; font-weight: 400; font-size: 13.5px; line-height: 1.5; color: #B9BFB3; text-wrap: pretty;">Яркие, чтобы праздник начался с порога</span></span>
+      <span data-omarr="" aria-hidden="true" style="flex: none; width: 34px; height: 34px; box-sizing: border-box; border-radius: 50%; border: 1px solid rgba(243,236,224,0.28); background: transparent; display: flex; align-items: center; justify-content: center; transition: background-color 200ms ease;"><svg viewBox="0 0 14 14" width="14" height="14"><path d="M1.5 7 H12.5 M8 2.5 L12.5 7 L8 11.5" fill="none" stroke="#EDE5D8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
     </a>
-    <a href="#catalog" data-omrow="" data-go="price:lo" onClick="{{ occClick }}" onPointerDown="{{ occMDown }}" onPointerUp="{{ occMUp }}" onPointerLeave="{{ occMUp }}" onPointerCancel="{{ occMUp }}" style="display: grid; grid-template-columns: 88px minmax(0, 1fr) 20px; align-items: center; gap: 16px; margin: 0; padding: 16px 0; border-top: 1px solid rgba(243,236,224,0.15); border-radius: 0; color: #F3ECE0; text-decoration: none; -webkit-tap-highlight-color: transparent; transition: background-color 300ms ease;">
-      <span style="position: relative; display: block; width: 88px; height: 88px;"><span aria-hidden="true" style="position: absolute; left: 22%; right: 22%; bottom: 2px; height: 8px; border-radius: 50%; background: radial-gradient(ellipse at center, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0) 70%);"></span><span data-omlift="" style="position: absolute; inset: 0; transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1);"><span data-omobj="" style="display: block; width: 100%; height: 100%;"><img loading="lazy" decoding="async" src="assets/obj-pencils.webp" alt="" style="display: block; width: 100%; height: 100%; object-fit: contain; transform: rotate(5deg); user-select: none;"></span></span></span>
-      <span style="min-width: 0; display: flex; flex-direction: column;"><span style="font-family: 'Manrope', sans-serif; font-size: 12px; line-height: 1.3; color: #B9BFB3;">04</span><span style="margin-top: 4px; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 28px; line-height: 1.05; color: #F3ECE0;">Учителю</span><span style="margin-top: 6px; font-family: 'Manrope', sans-serif; font-size: 14px; line-height: 1.45; color: #B9BFB3; text-wrap: pretty;">Лёгкие, чтобы ребёнку было удобно нести</span></span>
-      <span data-omarr="" aria-hidden="true" style="font-size: 20px; line-height: 1; color: rgba(243,236,224,0.6); transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1);">→</span>
+    <a href="#catalog" data-omrow="" data-go="price:lo" onClick="{{ occClick }}" onPointerDown="{{ occMDown }}" onPointerLeave="{{ occMUp }}" onPointerCancel="{{ occMUp }}" style="display: flex; align-items: center; gap: 18px; margin: 0; padding: 18px 0; border-top: 1px solid rgba(243,236,224,0.10); border-radius: 0; color: #EDE5D8; text-decoration: none; -webkit-tap-highlight-color: transparent;">
+      <span aria-hidden="true" style="position: relative; display: block; flex: none; width: 88px; height: 112px; border-radius: 44px 44px 0 0; background: radial-gradient(ellipse at 50% 30%, #3E4C40 0, #36443A 75%); box-shadow: inset 0 0 0 1px rgba(243,236,224,0.06);"><span data-omlift="" style="position: absolute; left: 2px; bottom: 6px; width: 84px; height: 112px; transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1);"><span data-omfloat="" style="display: block; width: 100%; height: 100%;"><span data-omobj="" style="display: block; width: 100%; height: 100%;"><img loading="lazy" decoding="async" src="assets/obj-pencils.webp" alt="" draggable="false" style="display: block; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; user-select: none;"></span></span></span></span>
+      <span style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column;"><span style="font-family: 'Manrope', sans-serif; font-weight: 500; font-size: 11px; line-height: 1.3; letter-spacing: 0.2em; color: #D2BC94;">04</span><span style="margin-top: 4px; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 26px; line-height: 1.1; color: #EDE5D8;">Учителю</span><span style="margin-top: 6px; font-family: 'Manrope', sans-serif; font-weight: 400; font-size: 13.5px; line-height: 1.5; color: #B9BFB3; text-wrap: pretty;">Лёгкие, чтобы ребёнку было удобно нести</span></span>
+      <span data-omarr="" aria-hidden="true" style="flex: none; width: 34px; height: 34px; box-sizing: border-box; border-radius: 50%; border: 1px solid rgba(243,236,224,0.28); background: transparent; display: flex; align-items: center; justify-content: center; transition: background-color 200ms ease;"><svg viewBox="0 0 14 14" width="14" height="14"><path d="M1.5 7 H12.5 M8 2.5 L12.5 7 L8 11.5" fill="none" stroke="#EDE5D8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
     </a>
-    <a href="#catalog" data-omrow="" data-go="price:lo" onClick="{{ occClick }}" onPointerDown="{{ occMDown }}" onPointerUp="{{ occMUp }}" onPointerLeave="{{ occMUp }}" onPointerCancel="{{ occMUp }}" style="display: grid; grid-template-columns: 88px minmax(0, 1fr) 20px; align-items: center; gap: 16px; margin: 0; padding: 16px 0; border-top: 1px solid rgba(243,236,224,0.15); border-radius: 0; color: #F3ECE0; text-decoration: none; -webkit-tap-highlight-color: transparent; transition: background-color 300ms ease;">
-      <span style="position: relative; display: block; width: 88px; height: 88px;"><span aria-hidden="true" style="position: absolute; left: 22%; right: 22%; bottom: 2px; height: 8px; border-radius: 50%; background: radial-gradient(ellipse at center, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0) 70%);"></span><span data-omlift="" style="position: absolute; inset: 0; transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1);"><span data-omobj="" style="display: block; width: 100%; height: 100%;"><img loading="lazy" decoding="async" src="assets/obj-vase.webp" alt="" style="display: block; width: 100%; height: 100%; object-fit: contain; transform: rotate(-4deg); user-select: none;"></span></span></span>
-      <span style="min-width: 0; display: flex; flex-direction: column;"><span style="font-family: 'Manrope', sans-serif; font-size: 12px; line-height: 1.3; color: #B9BFB3;">05</span><span style="margin-top: 4px; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 28px; line-height: 1.05; color: #F3ECE0;">Просто так</span><span style="margin-top: 6px; font-family: 'Manrope', sans-serif; font-size: 14px; line-height: 1.45; color: #B9BFB3; text-wrap: pretty;">Маленькая радость без повода</span></span>
-      <span data-omarr="" aria-hidden="true" style="font-size: 20px; line-height: 1; color: rgba(243,236,224,0.6); transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1);">→</span>
+    <a href="#catalog" data-omrow="" data-go="price:lo" onClick="{{ occClick }}" onPointerDown="{{ occMDown }}" onPointerLeave="{{ occMUp }}" onPointerCancel="{{ occMUp }}" style="display: flex; align-items: center; gap: 18px; margin: 0; padding: 18px 0; border-top: 1px solid rgba(243,236,224,0.10); border-radius: 0; color: #EDE5D8; text-decoration: none; -webkit-tap-highlight-color: transparent;">
+      <span aria-hidden="true" style="position: relative; display: block; flex: none; width: 88px; height: 112px; border-radius: 44px 44px 0 0; background: radial-gradient(ellipse at 50% 30%, #3E4C40 0, #36443A 75%); box-shadow: inset 0 0 0 1px rgba(243,236,224,0.06);"><span data-omlift="" style="position: absolute; left: 2px; bottom: 6px; width: 84px; height: 112px; transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1);"><span data-omfloat="" style="display: block; width: 100%; height: 100%;"><span data-omobj="" style="display: block; width: 100%; height: 100%;"><img loading="lazy" decoding="async" src="assets/obj-vase.webp" alt="" draggable="false" style="display: block; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; user-select: none;"></span></span></span></span>
+      <span style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column;"><span style="font-family: 'Manrope', sans-serif; font-weight: 500; font-size: 11px; line-height: 1.3; letter-spacing: 0.2em; color: #D2BC94;">05</span><span style="margin-top: 4px; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 26px; line-height: 1.1; color: #EDE5D8;">Просто так</span><span style="margin-top: 6px; font-family: 'Manrope', sans-serif; font-weight: 400; font-size: 13.5px; line-height: 1.5; color: #B9BFB3; text-wrap: pretty;">Маленькая радость без повода</span></span>
+      <span data-omarr="" aria-hidden="true" style="flex: none; width: 34px; height: 34px; box-sizing: border-box; border-radius: 50%; border: 1px solid rgba(243,236,224,0.28); background: transparent; display: flex; align-items: center; justify-content: center; transition: background-color 200ms ease;"><svg viewBox="0 0 14 14" width="14" height="14"><path d="M1.5 7 H12.5 M8 2.5 L12.5 7 L8 11.5" fill="none" stroke="#EDE5D8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
     </a>
-    <a href="#wedding" data-omrow="" data-go="wed" onClick="{{ occClick }}" onPointerDown="{{ occMDown }}" onPointerUp="{{ occMUp }}" onPointerLeave="{{ occMUp }}" onPointerCancel="{{ occMUp }}" style="display: grid; grid-template-columns: 88px minmax(0, 1fr) 20px; align-items: center; gap: 16px; margin: 0; padding: 16px 0; border-top: 1px solid rgba(243,236,224,0.15); border-radius: 0; color: #F3ECE0; text-decoration: none; -webkit-tap-highlight-color: transparent; transition: background-color 300ms ease;">
-      <span style="position: relative; display: block; width: 88px; height: 88px;"><span aria-hidden="true" style="position: absolute; left: 22%; right: 22%; bottom: 2px; height: 8px; border-radius: 50%; background: radial-gradient(ellipse at center, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0) 70%);"></span><span data-omlift="" style="position: absolute; inset: 0; transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1);"><span data-omobj="" style="display: block; width: 100%; height: 100%;"><img loading="lazy" decoding="async" src="assets/wedding-bouquet.webp" alt="" style="display: block; width: 100%; height: 100%; object-fit: contain; transform: rotate(3deg); user-select: none;"></span></span></span>
-      <span style="min-width: 0; display: flex; flex-direction: column;"><span style="font-family: 'Manrope', sans-serif; font-size: 12px; line-height: 1.3; color: #B9BFB3;">06</span><span style="margin-top: 4px; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 28px; line-height: 1.05; color: #F3ECE0;">Свадьба</span><span style="margin-top: 6px; font-family: 'Manrope', sans-serif; font-size: 14px; line-height: 1.45; color: #B9BFB3; text-wrap: pretty;">Букет невесты и бутоньерка</span></span>
-      <span data-omarr="" aria-hidden="true" style="font-size: 20px; line-height: 1; color: rgba(243,236,224,0.6); transition: transform 300ms cubic-bezier(0.16, 1, 0.3, 1);">→</span>
+    <a href="#wedding" data-omrow="" data-go="wed" onClick="{{ occClick }}" onPointerDown="{{ occMDown }}" onPointerLeave="{{ occMUp }}" onPointerCancel="{{ occMUp }}" style="display: flex; align-items: center; gap: 18px; margin: 0; padding: 18px 0; border-top: 1px solid rgba(243,236,224,0.10); border-radius: 0; color: #EDE5D8; text-decoration: none; -webkit-tap-highlight-color: transparent;">
+      <span aria-hidden="true" style="position: relative; display: block; flex: none; width: 88px; height: 112px; border-radius: 44px 44px 0 0; background: radial-gradient(ellipse at 50% 30%, #3E4C40 0, #36443A 75%); box-shadow: inset 0 0 0 1px rgba(243,236,224,0.06);"><span data-omlift="" style="position: absolute; left: 2px; bottom: 6px; width: 84px; height: 112px; transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1);"><span data-omfloat="" style="display: block; width: 100%; height: 100%;"><span data-omobj="" style="display: block; width: 100%; height: 100%;"><img loading="lazy" decoding="async" src="assets/wedding-bouquet.webp" alt="" draggable="false" style="display: block; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; user-select: none;"></span></span></span></span>
+      <span style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column;"><span style="font-family: 'Manrope', sans-serif; font-weight: 500; font-size: 11px; line-height: 1.3; letter-spacing: 0.2em; color: #D2BC94;">06</span><span style="margin-top: 4px; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 26px; line-height: 1.1; color: #EDE5D8;">Свадьба</span><span style="margin-top: 6px; font-family: 'Manrope', sans-serif; font-weight: 400; font-size: 13.5px; line-height: 1.5; color: #B9BFB3; text-wrap: pretty;">Букет невесты и бутоньерка</span></span>
+      <span data-omarr="" aria-hidden="true" style="flex: none; width: 34px; height: 34px; box-sizing: border-box; border-radius: 50%; border: 1px solid rgba(243,236,224,0.28); background: transparent; display: flex; align-items: center; justify-content: center; transition: background-color 200ms ease;"><svg viewBox="0 0 14 14" width="14" height="14"><path d="M1.5 7 H12.5 M8 2.5 L12.5 7 L8 11.5" fill="none" stroke="#EDE5D8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
     </a>
   </div>
   <div style="position: relative; z-index: 2; display: var(--o-mob, none); align-items: center; justify-content: space-between; gap: 16px; margin: 16px 20px 0;">
@@ -544,27 +622,28 @@ button{font:inherit}
   </div>
 </section>
 <section id="how" ref="{{ howRef }}" data-screen-label="Как заказать" aria-labelledby="how-h" style="overflow-x: clip; position: relative; display: flex; flex-direction: var(--h-dir, row); align-items: stretch; background: #F3ECE0; color: #3B4636; font-family: 'Manrope', system-ui, sans-serif;">
-  <div data-hleft="" style="flex: 0 0 var(--h-lw, 38%); position: var(--h-lpos, sticky); top: 0; height: var(--h-lh, 100vh); align-self: flex-start; overflow: hidden; box-sizing: border-box; padding: var(--h-lpad, 96px 9% 80px 7%); background: #2F3B31; color: #F3ECE0; display: flex; flex-direction: column; justify-content: center; z-index: 1;">
-    <div data-hmatw="" aria-hidden="true" style="position: absolute; right: var(--h-mr, 6%); top: var(--h-mt, auto); bottom: var(--h-mb, -40px); height: var(--h-mh, 260px); aspect-ratio: 306 / 900; pointer-events: none; z-index: 0;">
-      <div data-hmin="" style="width: 100%; height: 100%;"><div data-hmfloat="" style="width: 100%; height: 100%;"><img loading="lazy" decoding="async" data-hmat="" src="assets/flower-05-matthiola.webp" alt="" style="display: block; width: 100%; height: 100%; object-fit: contain; transform: rotate(-20deg); filter: var(--h-mf, blur(3px)); user-select: none;"></div></div>
+  <div data-hleft="" style="flex: 0 0 var(--h-lw, 38%); position: var(--h-lpos, sticky); top: 0; height: var(--h-lh, 100vh); align-self: var(--h-las, flex-start); margin: var(--h-lmar, 0px); border-radius: var(--h-lrad, 0px); overflow: var(--h-lov, hidden); box-sizing: border-box; padding: var(--h-lpad, 96px 9% 80px 7%); background: #2F3B31; color: #F3ECE0; display: flex; flex-direction: column; justify-content: center; z-index: 1; -webkit-font-smoothing: var(--h-fs, auto); -moz-osx-font-smoothing: var(--h-mfs, auto);">
+    <div data-hframe="" aria-hidden="true" style="display: var(--h-mob, none); position: absolute; inset: 10px; border: 1px solid rgba(237,229,216,0.16); border-radius: 1px; pointer-events: none; z-index: 0;"></div>
+    <div data-hmatw="" aria-hidden="true" style="position: absolute; right: var(--h-mr, 6%); top: var(--h-mt, auto); bottom: var(--h-mb, -40px); height: var(--h-mh, 260px); aspect-ratio: 306 / 900; pointer-events: none; z-index: var(--h-mz, 0);">
+      <div data-hmin="" style="width: 100%; height: 100%;"><div data-hmfloat="" style="width: 100%; height: 100%;"><img loading="lazy" decoding="async" data-hmat="" src="assets/flower-05-matthiola.webp" alt="" style="display: block; width: 100%; height: 100%; object-fit: contain; transform: rotate(var(--h-ma, -20deg)); filter: var(--h-mf, blur(3px)); user-select: none;"></div></div>
     </div>
-    <div style="position: relative; z-index: 1;">
-      <div data-hl="" style="font-weight: 500; font-size: 12px; letter-spacing: 0.2em; color: #B9BFB3; line-height: 1.3;">КАК ЗАКАЗАТЬ</div>
-      <h2 id="how-h" style="margin: var(--h-hm, 20px) 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: var(--h-h2, clamp(52px, 4.7vw, 70px)); line-height: var(--h-hlh, 1.02); letter-spacing: -0.005em; color: #F3ECE0;">
+    <div style="position: relative; z-index: 1; text-align: var(--h-lta, left);">
+      <div data-hl="" style="font-weight: 500; font-size: var(--h-ef, 12px); letter-spacing: var(--h-el, 0.2em); padding-left: var(--h-epl, 0px); color: var(--h-ec, #B9BFB3); line-height: 1.3;">КАК ЗАКАЗАТЬ</div>
+      <h2 id="how-h" style="margin: var(--h-hm, 20px) 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: var(--h-h2, clamp(52px, 4.7vw, 70px)); line-height: var(--h-hlh, 1.02); letter-spacing: var(--h-hls, -0.005em); color: var(--h-hc, #F3ECE0);">
         <span data-hl="" style="display: block;">Три шага</span>
-        <span data-hl="" style="display: block;">до вашего</span>
-        <span data-hl="" style="display: block; padding-bottom: 0.06em;"><em style="font-style: italic; font-weight: 300; color: #D9A79C;">букета</em></span>
+        <span data-hl="" style="display: var(--h-l2d, block);">до вашего</span><span style="display: var(--h-l2sp, none);"> </span>
+        <span data-hl="" style="display: var(--h-l2d, block); padding-bottom: 0.06em;"><em style="font-style: italic; font-weight: 300; color: var(--h-acc, #D9A79C);">букета</em></span>
       </h2>
       <div data-hl="" style="position: relative; margin-top: 36px; display: var(--h-ind, flex); flex-direction: column; align-items: flex-start; gap: 14px;">
         <span aria-hidden="true" style="position: absolute; left: 0; top: 4px; bottom: 4px; width: 1px; background: rgba(243,236,224,0.15);"></span>
         <span data-hfill="" aria-hidden="true" style="position: absolute; left: 0; top: 4px; bottom: 4px; width: 1px; background: #D9A79C; transform: scaleY(0); transform-origin: 50% 0;"></span>
         <button type="button" data-hind="0" onClick="{{ howInd }}" style="display: flex; align-items: baseline; gap: 12px; padding: 0 0 0 22px; border: none; background: none; cursor: pointer; text-align: left; color: #F3ECE0; transition: color 400ms ease;"><span style="font-family: 'Manrope', sans-serif; font-size: 12px;">1</span><span style="font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 30px; line-height: 1.2;">Выбор</span></button><button type="button" data-hind="1" onClick="{{ howInd }}" style="display: flex; align-items: baseline; gap: 12px; padding: 0 0 0 22px; border: none; background: none; cursor: pointer; text-align: left; color: rgba(243,236,224,0.35); transition: color 400ms ease;"><span style="font-family: 'Manrope', sans-serif; font-size: 12px;">2</span><span style="font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 30px; line-height: 1.2;">Фото</span></button><button type="button" data-hind="2" onClick="{{ howInd }}" style="display: flex; align-items: baseline; gap: 12px; padding: 0 0 0 22px; border: none; background: none; cursor: pointer; text-align: left; color: rgba(243,236,224,0.35); transition: color 400ms ease;"><span style="font-family: 'Manrope', sans-serif; font-size: 12px;">3</span><span style="font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 30px; line-height: 1.2;">Доставка</span></button>
       </div>
-      <p data-hl="" style="margin: var(--h-pm, 40px) 0 0; max-width: 340px; font-size: 16px; line-height: 1.6; color: #B9BFB3; text-wrap: pretty;">Не знаете, что выбрать? Расскажите о человеке и бюджете — мы подскажем.</p>
-      <div data-hl="" style="margin-top: 28px; display: flex; flex-wrap: wrap; flex-direction: var(--h-bdir, row); align-items: var(--h-bai, center); gap: var(--h-bgap, 16px 24px);">
-        <button type="button" data-trigger="" onClick="{{ openCard }}" style="height: var(--h-bh, 48px); border-radius: 26px; padding: 0 26px; border: none; border-radius: 24px; background: #F3ECE0; color: #2F3B31; font-family: 'Manrope', sans-serif; font-weight: 500; font-size: 15px; cursor: pointer; transition: background-color 200ms ease;" style-hover="background: #E9E0D2;">Написать флористу</button>
+      <p data-hl="" style="margin: var(--h-pm, 40px) var(--h-pmx, 0px) 0; max-width: var(--h-pmw, 340px); font-size: var(--h-pf, 16px); line-height: 1.6; color: #B9BFB3; text-wrap: pretty;">Не знаете, что выбрать? Расскажите<span style="display: var(--h-psp, inline);"> </span><span style="display: var(--h-pbr, inline);">о человеке и бюджете — мы подскажем.</span></p>
+      <div data-hl="" data-hbtns="" style="margin-top: var(--h-bm, 28px); display: flex; flex-wrap: wrap; flex-direction: var(--h-bdir, row); align-items: var(--h-bai, center); gap: var(--h-bgap, 16px 24px);">
+        <button type="button" data-trigger="" onClick="{{ openCard }}" data-hbtn="" style="height: var(--h-bh, 48px); padding: 0 26px; border: none; border-radius: var(--h-brad, 24px); background: #F3ECE0; color: #2F3B31; font-family: 'Manrope', sans-serif; font-weight: 500; font-size: 15px; cursor: pointer; transition: background-color 200ms ease;" style-hover="background: #E9E0D2;">Написать флористу</button>
         <a href="tel:+79643906960" style="display: var(--h-dsk, inline); font-size: 15px; color: #F3ECE0; text-decoration: none; white-space: nowrap;" style-hover="color: #D9A79C;">+7 964 390-69-60</a>
-        <a href="tel:+79643906960" style="display: var(--h-mob, none); align-self: flex-start; padding: 10px 0; font-family: 'Manrope', sans-serif; font-weight: 500; font-size: 15px; line-height: 1.5; color: #F3ECE0; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px;">или позвоните: +7 964 390-69-60</a>
+        <a href="tel:+79643906960" data-hcall="" style="display: var(--h-mob, none); align-self: center; padding: 10px 0; font-family: 'Manrope', sans-serif; font-weight: 500; font-size: 15px; line-height: 1.5; color: #EDE5D8; text-decoration: underline; text-decoration-color: rgba(237,229,216,0.5); text-decoration-thickness: 1px; text-underline-offset: 4px;">или позвоните: +7 964 390-69-60</a>
       </div>
     </div>
   </div>
@@ -639,7 +718,7 @@ button{font:inherit}
     </div>
   </div>
 </section>
-<section id="manager" ref="{{ farRef }}" data-screen-label="Управляющая" aria-labelledby="man-h" style="position: relative; overflow: hidden; min-height: max(100vh, 800px); box-sizing: border-box; padding: var(--f-pad, 0px); display: var(--f-disp, block); flex-direction: column; background: #2F3B31; color: #F3ECE0; font-family: 'Manrope', system-ui, sans-serif;">
+<section id="manager" ref="{{ farRef }}" data-screen-label="Управляющая" aria-labelledby="man-h" style="position: relative; overflow: hidden; min-height: var(--f-mh, max(100vh, 800px)); box-sizing: border-box; padding: var(--f-pad, 0px); display: var(--f-disp, block); flex-direction: column; background: #2F3B31; color: #F3ECE0; font-family: 'Manrope', system-ui, sans-serif; -webkit-font-smoothing: var(--f-fs, auto); -moz-osx-font-smoothing: var(--f-mfs, auto);">
   <div data-ftulw="" aria-hidden="true" style="position: absolute; right: var(--f-tr, -54px); top: var(--f-tt, 25%); height: var(--f-th, 320px); aspect-ratio: 57 / 242; z-index: 0; pointer-events: none;">
     <div data-ftin="" style="width: 100%; height: 100%;"><div data-ftfloat="" style="width: 100%; height: 100%;"><img loading="lazy" decoding="async" data-ftul="" src="assets/flower-06-tulip.webp" alt="" style="display: block; width: 100%; height: 100%; object-fit: contain; transform: rotate(-30deg); filter: var(--f-tf, blur(8px)); user-select: none;"></div></div>
   </div>
@@ -650,10 +729,10 @@ button{font:inherit}
   </div>
 
   <div data-fportw="" style="position: var(--f-ppos, absolute); left: var(--f-pl, 22%); bottom: 0; z-index: 1; order: 3; display: flex; flex-direction: column; align-items: var(--f-pwai, center); margin: var(--f-pm, 0px); border-bottom: var(--f-pwbb, none);">
-    <div data-fy2="" style="display: var(--f-mob, none); position: absolute; left: 0; top: 0; z-index: 2;"><div data-fnum2="" style="font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 84px; line-height: 0.85; color: #D9A79C; font-variant-numeric: tabular-nums;">27</div><div style="margin-top: 10px; font-weight: 500; font-size: 11px; letter-spacing: 0.16em; line-height: 1.5; color: #B9BFB3;">ЛЕТ<br>С ЦВЕТАМИ</div></div>
+    <div data-fy2="" style="display: var(--f-mob, none); position: absolute; left: 0; top: 0; z-index: 2;"><div data-fnum2="" style="font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 84px; line-height: 0.85; color: var(--f-acc, #D9A79C); font-variant-numeric: tabular-nums;">27</div><div style="margin-top: 10px; font-weight: 500; font-size: 11px; letter-spacing: 0.16em; line-height: 1.5; color: #B9BFB3;">ЛЕТ<br>С ЦВЕТАМИ</div></div>
     <div data-fport="" style="position: relative; height: var(--f-ph, 90vh); width: var(--f-pw, auto); aspect-ratio: 956 / 1278; border-bottom: var(--f-pbb, none);">
       <img loading="lazy" decoding="async" src="assets/manager-portrait.webp" alt="Управляющая магазином «Моне» с букетом" style="display: block; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; user-select: none;">
-      <div data-fpill="" style="position: absolute; left: 50%; bottom: var(--f-pilb, 28px); transform: translateX(-50%); display: var(--f-pild, var(--f-dsk, block)); white-space: nowrap; padding: 8px 16px; border-radius: 20px; background: rgba(47,59,49,0.85); border: 1px solid rgba(243,236,224,0.25); font-weight: 500; font-size: 13px; color: #F3ECE0;">Тут будет Ваша фотография</div>
+      <div data-fpill="" style="position: absolute; left: 50%; bottom: var(--f-pilb, 28px); z-index: 1; transform: translateX(-50%); display: var(--f-pild, var(--f-dsk, block)); white-space: nowrap; padding: 8px 16px; border-radius: 20px; background: rgba(47,59,49,0.85); border: 1px solid rgba(243,236,224,0.25); font-weight: 500; font-size: 13px; color: #F3ECE0;">Тут будет Ваша фотография</div>
     </div>
     <div data-fpill2="" style="display: var(--f-p2d, var(--f-mob, none)); margin-top: 14px; padding: 8px 16px; border-radius: 20px; background: rgba(47,59,49,0.85); border: 1px solid rgba(243,236,224,0.25); font-weight: 500; font-size: 13px; color: #F3ECE0;">Тут будет Ваша фотография</div>
   </div>
@@ -664,11 +743,15 @@ button{font:inherit}
       <h2 id="man-h" style="margin: var(--f-hm, 20px) 0 0; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: var(--f-h2fit, var(--f-h2, 80px)); line-height: var(--f-hlh, 1); letter-spacing: -0.005em; color: #F3ECE0;">
         <span data-fl="" style="display: block; white-space: nowrap;">За ваш букет</span>
         <span data-fl="" data-fl2="" style="display: block; padding-left: var(--f-s1, 96px); white-space: nowrap;">лично отвечает</span>
-        <span data-fl="" data-fl2="" style="display: block; padding-left: var(--f-s2, 192px); padding-bottom: 0.06em; white-space: nowrap;"><em style="font-style: italic; font-weight: 300; color: #D9A79C;">управляющая</em></span>
+        <span data-fl="" data-fl2="" style="display: block; padding-left: var(--f-s2, 192px); padding-bottom: 0.06em; white-space: nowrap;"><em style="font-style: italic; font-weight: 300; color: var(--f-acc, #D9A79C);">управляющая</em></span>
       </h2>
     </div>
       <div data-fl="" style="order: 4; display: var(--f-nrow, none); flex-wrap: wrap; align-items: baseline; column-gap: 8px; row-gap: 2px; margin-top: 16px;"><span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 300; font-size: 24px; line-height: 1.2; color: #F3ECE0;">Ирина Ковалёва</span><span style="font-size: 13px; line-height: 1.4; color: #B9BFB3;">· управляющая магазина</span></div>
-    <div data-fmlet="" style="order: 5; display: var(--f-mob, none); margin-top: 32px;"><p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 300; font-size: 30px; line-height: 1.2; color: #F3ECE0;"><span data-fqw="" style="display: inline-block; color: #D9A79C;">—</span> <span data-fqw="" style="display: inline-block;">Ни</span> <span data-fqw="" style="display: inline-block;">один</span> <span data-fqw="" style="display: inline-block;">заказ</span> <span data-fqw="" style="display: inline-block;">не</span> <span data-fqw="" style="display: inline-block;">уходит</span> <span data-fqw="" style="display: inline-block;">из</span> <span data-fqw="" style="display: inline-block;">магазина,</span> <span data-fqw="" style="display: inline-block;">пока</span> <span data-fqw="" style="display: inline-block;">я</span> <span data-fqw="" style="display: inline-block;">его</span> <span data-fqw="" style="display: inline-block;">не</span> <span data-fqw="" style="display: inline-block;">посмотрю.</span></p><p data-fqx="" style="margin: 14px 0 0; font-size: 15px; line-height: 1.6; color: #B9BFB3; text-wrap: pretty;">Меня зовут Ирина. Я двадцать семь лет работаю с цветами — и до сих пор волнуюсь за каждый букет, будто дарю его сама.</p></div>
+    <div data-fnote="" style="order: 5; display: var(--f-mob, none); position: relative; z-index: 3; margin-top: -44px; box-sizing: border-box; padding: 34px 26px 28px; background: #F6F0E6; border-radius: 2px; box-shadow: 0 30px 60px -30px rgba(0,0,0,0.45); color: #3B4636; text-align: left;">
+      <p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 300; font-size: 27px; line-height: 1.2; color: #3B4636;"><span data-fqw="" style="display: inline-block;">«Ни</span> <span data-fqw="" style="display: inline-block;">один</span> <span data-fqw="" style="display: inline-block;">заказ</span> <span data-fqw="" style="display: inline-block;">не</span> <span data-fqw="" style="display: inline-block;">уходит</span> <span data-fqw="" style="display: inline-block;">из</span> <span data-fqw="" style="display: inline-block;">магазина,</span> <span data-fqw="" style="display: inline-block;">пока</span> <span data-fqw="" style="display: inline-block;">я</span> <span data-fqw="" style="display: inline-block;">его</span> <span data-fqw="" style="display: inline-block;">не</span> <span data-fqw="" style="display: inline-block;">посмотрю.»</span></p>
+      <p data-fqx="" style="margin: 14px 0 0; font-size: 14.5px; line-height: 1.6; color: #6B6A5C; text-wrap: pretty;">Двадцать семь лет работаю с цветами — и до сих пор волнуюсь за каждый букет, будто дарю его сама.</p>
+      <div data-fsig="" style="margin-top: 22px; display: flex; align-items: center; gap: 12px;"><span aria-hidden="true" style="flex: none; width: 28px; height: 1px; background: #B97F76;"></span><span style="display: flex; flex-direction: column;"><span style="font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 21px; line-height: 1.2; color: #3B4636;">Ирина Ковалёва</span><span style="margin-top: 2px; font-size: 12px; line-height: 1.4; color: #6B6A5C;">управляющая «Моне»</span></span></div>
+    </div>
     <p data-fl="" style="order: var(--f-lord, 4); display: var(--f-letd, block); margin: var(--f-lm, 36px) 0 0 var(--f-step, 96px); max-width: 500px; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: var(--f-let, 25px); line-height: 1.45; color: rgba(243,236,224,0.85); text-wrap: pretty; text-indent: -0.9em;"><span data-fdash="">— </span>Меня зовут Ирина. Я двадцать семь лет работаю с цветами — и до сих пор волнуюсь за каждый букет, будто дарю его сама. Поэтому ни один заказ не уходит из магазина, пока я его не посмотрю.</p>
     <div data-fl="" style="order: 5; margin: 28px 0 0 var(--f-step, 96px); display: var(--f-sdisp, flex); align-items: center; flex-wrap: wrap; gap: 16px 40px;">
       <div>
@@ -677,7 +760,7 @@ button{font:inherit}
       </div>
       <div style="display: var(--f-dsk, block);"><button type="button" data-trigger="" onClick="{{ openCard }}" style=" height: 52px; padding: 0 30px; border: none; border-radius: 26px; background: #F3ECE0; color: #2F3B31; font-family: 'Manrope', sans-serif; font-weight: 500; font-size: 15px; cursor: pointer; white-space: nowrap; transition: background-color 200ms ease;" style-hover="background: #E9E0D2;">Написать Ирине</button></div>
     </div>
-    <div data-fprow="" style="order: 6; margin: var(--f-prmar, 0px); margin-top: var(--f-prm, 56px); padding: var(--f-prpad, 0px); display: grid; grid-template-columns: var(--f-pcols, repeat(3, minmax(0, 1fr))); grid-auto-flow: var(--f-paf, row); grid-auto-columns: var(--f-pac, auto); gap: var(--f-pgap, 32px); overflow-x: var(--f-pox, visible); scroll-snap-type: var(--f-pss, none); scroll-padding: 0 22px; scrollbar-width: none;">
+    <div data-fprow="" style="order: 6; margin: var(--f-prmar, 0px); margin-top: var(--f-prm, 56px); padding: var(--f-prpad, 0px); display: var(--f-prd, grid); grid-template-columns: var(--f-pcols, repeat(3, minmax(0, 1fr))); grid-auto-flow: var(--f-paf, row); grid-auto-columns: var(--f-pac, auto); gap: var(--f-pgap, 32px); overflow-x: var(--f-pox, visible); scroll-snap-type: var(--f-pss, none); scroll-padding: 0 22px; scrollbar-width: none;">
         <div data-fl="" data-fcard="" style="min-width: 0; border-top: var(--f-cbt, 1px solid rgba(243,236,224,0.15)); padding: var(--f-cpad, 18px 0 0); background: var(--f-cbg, transparent); border-radius: var(--f-crad, 0px); scroll-snap-align: start; box-sizing: border-box; display: var(--f-pdisp, block); gap: 16px;">
           <div style="flex: none; width: var(--f-pnw, auto); font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: var(--f-pn, 44px); line-height: 1; color: #D9A79C;">01</div>
           <div style="min-width: 0;"><div style="margin-top: var(--f-ptm, 10px); font-weight: 500; font-size: 16px; line-height: 1.35; color: #F3ECE0;">Смотрю каждый букет</div><p style="margin: 6px 0 0; font-size: var(--f-pts, 14px); line-height: 1.5; color: #B9BFB3; text-wrap: pretty;">Цветы, упаковку и открытку — до того, как пришлём вам фото.</p></div>
@@ -691,8 +774,13 @@ button{font:inherit}
           <div style="min-width: 0;"><div style="margin-top: var(--f-ptm, 10px); font-weight: 500; font-size: 16px; line-height: 1.35; color: #F3ECE0;">Всегда на связи</div><p style="margin: 6px 0 0; font-size: var(--f-pts, 14px); line-height: 1.5; color: #B9BFB3; text-wrap: pretty;">Если что-то огорчило — напишите мне, я всё исправлю.</p></div>
         </div>
     </div>
-    <div data-fdots="" aria-hidden="true" style="order: 6; display: var(--f-mob, none); gap: 8px; margin-top: 14px;"><span style="width: 6px; height: 6px; border-radius: 50%; background: #D9A79C; transition: background-color 300ms ease;"></span><span style="width: 6px; height: 6px; border-radius: 50%; background: rgba(243,236,224,0.25); transition: background-color 300ms ease;"></span><span style="width: 6px; height: 6px; border-radius: 50%; background: rgba(243,236,224,0.25); transition: background-color 300ms ease;"></span></div>
-    <div data-fl="" style="order: 7; display: var(--f-mob, none); margin-top: 32px;"><button type="button" data-trigger="" onClick="{{ openCard }}" style="width: 100%; height: 52px; padding: 0 30px; border: none; border-radius: 26px; background: #F3ECE0; color: #2F3B31; font-family: 'Manrope', sans-serif; font-weight: 500; font-size: 15px; cursor: pointer; white-space: nowrap; transition: background-color 200ms ease;" style-hover="background: #E9E0D2;">Написать Ирине</button></div>
+    <div data-fprom="" style="order: 6; display: var(--f-mob, none); margin-top: 56px; text-align: center;">
+      <div data-fpr="" style="font-weight: 500; font-size: 11px; letter-spacing: 0.24em; padding-left: 0.24em; line-height: 1.3; color: #9DA597;">ЧТО Я ВАМ ОБЕЩАЮ</div>
+      <div data-fpr="" style="margin-top: 30px;"><div style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 300; font-size: 20px; line-height: 1.2; color: #D2BC94;">i</div><div style="margin-top: 6px; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 25px; line-height: 1.15; color: #EDE5D8;">Смотрю каждый букет</div><p style="margin: 8px auto 0; max-width: 280px; font-size: 14px; line-height: 1.6; color: #B9BFB3; text-wrap: pretty;">Цветы, упаковку и открытку — до того, как пришлём вам фото.</p></div>
+      <div data-fpr=""><div aria-hidden="true" style="width: 24px; height: 1px; margin: 30px auto; background: rgba(243,236,224,0.22);"></div><div style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 300; font-size: 20px; line-height: 1.2; color: #D2BC94;">ii</div><div style="margin-top: 6px; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 25px; line-height: 1.15; color: #EDE5D8;">Помню о пожеланиях</div><p style="margin: 8px auto 0; max-width: 280px; font-size: 14px; line-height: 1.6; color: #B9BFB3; text-wrap: pretty;">Просили «помягче» или «без лилий» — так и будет.</p></div>
+      <div data-fpr=""><div aria-hidden="true" style="width: 24px; height: 1px; margin: 30px auto; background: rgba(243,236,224,0.22);"></div><div style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 300; font-size: 20px; line-height: 1.2; color: #D2BC94;">iii</div><div style="margin-top: 6px; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 25px; line-height: 1.15; color: #EDE5D8;">Всегда на связи</div><p style="margin: 8px auto 0; max-width: 280px; font-size: 14px; line-height: 1.6; color: #B9BFB3; text-wrap: pretty;">Если что-то огорчило — напишите мне, я всё исправлю.</p></div>
+    </div>
+    <div data-fl="" style="order: 7; display: var(--f-mob, none); margin-top: 44px;"><button type="button" data-trigger="" onClick="{{ openCard }}" style="width: 100%; height: 52px; padding: 0 30px; border: none; border-radius: 26px; background: #F3ECE0; color: #2F3B31; font-family: 'Manrope', sans-serif; font-weight: 500; font-size: 15px; cursor: pointer; white-space: nowrap; transition: background-color 200ms ease;" style-hover="background: #E9E0D2;">Написать Ирине</button></div>
   </div>
 </section>
 <section id="fresh" ref="{{ freshRef }}" data-screen-label="Свежесть" aria-labelledby="fresh-h" style="position: relative; overflow: hidden; min-height: max(125vh, 1040px); box-sizing: border-box; padding: var(--r-pad, 112px 7% 120px); background: #F3ECE0; color: #3B4636; font-family: 'Manrope', system-ui, sans-serif;">
@@ -1303,6 +1391,12 @@ class Component extends DCLogic {
 
   componentWillUnmount() {
     if (this.onSitKey) window.removeEventListener('keydown', this.onSitKey);
+    if (this.onShKey) window.removeEventListener('keydown', this.onShKey);
+    if (this.scIO) this.scIO.disconnect();
+    if (this.oMIO) this.oMIO.disconnect(); clearTimeout(this.oGoT);
+    if (this.hMIO) this.hMIO.disconnect();
+    if (this.fPIO) this.fPIO.disconnect();
+    (this.scIn || []).concat(this.scFloat || []).forEach(a => a.cancel());
     if (this.perfIO) this.perfIO.disconnect(); clearInterval(this.perfT);
     window.removeEventListener('resize', this.onResize);
     window.removeEventListener('scroll', this.onScroll);
@@ -1548,13 +1642,142 @@ class Component extends DCLogic {
     window.addEventListener('keydown', this.onSitKey);
     this.onBq = e => this.openAt({ currentTarget: e.target }, 'contact');
     document.addEventListener('bouquet-open', this.onBq);
+    this.initSitCloud();
+  }
+
+  // телефон: облако историй + шторка
+  initSitCloud() {
+    const S = this.sitRef.current, C = S && S.querySelector('[data-scloud]'), Sh = this.sheetEl = document.querySelector('[data-sheet]'), B = document.querySelector('[data-sback]');
+    if (!C || !Sh || !B) return;
+    const E = 'cubic-bezier(0.16, 1, 0.3, 1)', Rm = this.reduce;
+    this.scIn = []; this.scFloat = [];
+    [...C.querySelectorAll('[data-sc]')].forEach((b, i) => {
+      const o = { delay: i * 120, duration: Rm ? 500 : 900, easing: E, fill: 'both' };
+      const a = b.querySelector('[data-scin]').animate(Rm ? [{ opacity: 0 }, { opacity: 1 }] : [{ opacity: 0, transform: 'translateY(24px)' }, { opacity: 1, transform: 'translateY(0px)' }], o); a.pause(); this.scIn.push(a);
+      if (!Rm) { const r = b.querySelector('[data-scobj] img').animate([{ transform: 'rotate(3deg)' }, { transform: 'rotate(0deg)' }], o); r.pause(); this.scIn.push(r); }
+    });
+    const fk = [{ transform: 'translateY(0px)' }, { transform: 'translateY(-3px)' }, { transform: 'translateY(0px)' }, { transform: 'translateY(3px)' }, { transform: 'translateY(0px)' }];
+    if (!Rm && this.props.ambient !== false) C.querySelectorAll('[data-scobj]').forEach((el, i) => { const a = el.animate(fk, { duration: 7000, delay: -1400 * i, iterations: Infinity, easing: 'ease-in-out' }); a.pause(); this.scFloat.push(a); });
+    this.scIO = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting && !this.scPlayed && e.intersectionRatio >= 0.1) { this.scPlayed = true; this.scIn.forEach(a => a.play()); }
+      this.scFloat.forEach(a => { if (e.isIntersecting) { if (a.playState !== 'running') a.play(); } else if (a.playState === 'running') a.pause(); });
+    }), { threshold: [0, 0.1] });
+    this.scIO.observe(C);
+    // свайпы по шторке: вниз — закрыть, влево/вправо — следующая/предыдущая
+    const sc = Sh.querySelector('[data-shscroll]'), st = { x: null };
+    Sh.addEventListener('touchstart', e => { if (e.touches.length !== 1 || this.shClosing) { st.x = null; return; } const p = e.touches[0]; st.x = p.clientX; st.y = p.clientY; st.t = performance.now(); st.mode = null; }, { passive: true });
+    Sh.addEventListener('touchmove', e => {
+      if (st.x == null) return;
+      const p = e.touches[0], dx = p.clientX - st.x, dy = p.clientY - st.y;
+      if (!st.mode) { if (Math.abs(dx) < 8 && Math.abs(dy) < 8) return; st.mode = Math.abs(dx) > Math.abs(dy) ? 'x' : dy > 0 && sc.scrollTop <= 0 ? 'down' : 'scroll'; }
+      if (st.mode === 'down') { e.preventDefault(); this.shDy = Math.max(0, dy); Sh.style.transform = 'translateY(' + this.shDy + 'px)'; }
+      else if (st.mode === 'x') e.preventDefault();
+    }, { passive: false });
+    const end = (e, cancel) => {
+      if (st.x == null) return;
+      const p = e.changedTouches[0], dx = p.clientX - st.x, dy = p.clientY - st.y, v = dy / Math.max(1, performance.now() - st.t), m = st.mode;
+      st.x = null;
+      if (m === 'down') {
+        if (!cancel && (dy > 80 || (v > 0.5 && dy > 20))) this.sheetClose();
+        else { Sh.style.transform = ''; Sh.animate([{ transform: 'translateY(' + (this.shDy || 0) + 'px)' }, { transform: 'translateY(0px)' }], { duration: 300, easing: E }); }
+        this.shDy = 0;
+      } else if (m === 'x' && !cancel && Math.abs(dx) > 50) this.sheetGo(dx < 0 ? 1 : -1);
+    };
+    Sh.addEventListener('touchend', e => end(e, false));
+    Sh.addEventListener('touchcancel', e => end(e, true));
+    B.addEventListener('touchmove', e => e.preventDefault(), { passive: false });
+    this.onShKey = e => { if (this.shOpen && e.key === 'Escape') this.sheetClose(); };
+    window.addEventListener('keydown', this.onShKey);
+  }
+
+  sheetFill(k) {
+    const Sh = this.sheetEl, d = this.sitData()[k], imgs = ['obj-clock', 'obj-instant-photo', 'obj-shears', 'obj-vase', 'obj-pencils'], hs = [94, 88, 74, 94, 86];
+    // короткие слова и тире не остаются в конце строки
+    const nb = s => s.replace(/ —/g, '\u00A0—').replace(/(^|[\s\u00A0])([а-яё]{1,2}) /gi, '$1$2\u00A0').replace(/(^|[\s\u00A0])([а-яё]{1,2}) /gi, '$1$2\u00A0');
+    Sh.querySelector('[data-shnum]').textContent = '0' + (k + 1) + ' / 05';
+    Sh.querySelector('[data-shtitle]').textContent = nb(d[1]);
+    Sh.querySelector('[data-shans]').textContent = d[3] || d[2];
+    Sh.querySelector('[data-shact]').textContent = d[4];
+    Sh.querySelector('[data-shimg]').src = 'assets/' + imgs[k] + '.webp';
+    Sh.querySelector('[data-shobj]').style.height = hs[k] + '%';
+    this.shK = k;
+  }
+
+  sheetOpen(k, opener) {
+    const Sh = this.sheetEl, B = document.querySelector('[data-sback]');
+    if (!Sh || !B || this.shOpen) return;
+    const E = 'cubic-bezier(0.16, 1, 0.3, 1)', Rm = this.reduce;
+    this.shOpen = true; this.shOpener = opener; this.shY = window.scrollY; this.shDy = 0;
+    if (this.state.card) this.setState({ card: null });
+    this.sheetFill(k);
+    Sh.style.setProperty('--sh-mh', Math.round(window.innerHeight * 0.9) + 'px');
+    document.documentElement.style.overflow = 'hidden';
+    B.style.display = 'block'; Sh.style.display = 'block'; Sh.style.transform = '';
+    Sh.querySelector('[data-shscroll]').scrollTop = 0;
+    this.updatePanel();
+    [B, Sh].forEach(x => x.getAnimations().forEach(a => a.cancel()));
+    B.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 250, fill: 'forwards' });
+    Sh.animate(Rm ? [{ opacity: 0 }, { opacity: 1 }] : [{ transform: 'translateY(100%)' }, { transform: 'translateY(0px)' }], { duration: Rm ? 250 : 420, easing: E });
+    Sh.querySelector('[data-shtitle]').focus({ preventScroll: true });
+    if (this.shFloat) this.shFloat.cancel();
+    this.shFloat = Rm || this.props.ambient === false ? null : Sh.querySelector('[data-shobj]').animate([{ transform: 'translateY(0px)' }, { transform: 'translateY(-3px)' }, { transform: 'translateY(0px)' }, { transform: 'translateY(3px)' }, { transform: 'translateY(0px)' }], { duration: 7000, iterations: Infinity, easing: 'ease-in-out' });
+  }
+
+  sheetClose(after) {
+    const Sh = this.sheetEl, B = document.querySelector('[data-sback]');
+    if (!this.shOpen || this.shClosing || !Sh) return;
+    this.shClosing = true;
+    const Rm = this.reduce, cur = this.shDy || 0;
+    this.shDy = 0;
+    [B, Sh].forEach(x => x.getAnimations().forEach(a => a.cancel()));
+    Sh.style.transform = '';
+    B.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 300, fill: 'forwards' });
+    Sh.animate(Rm ? [{ opacity: 1 }, { opacity: 0 }] : [{ transform: 'translateY(' + cur + 'px)' }, { transform: 'translateY(100%)' }], { duration: 300, easing: 'cubic-bezier(0.4, 0, 1, 1)', fill: 'forwards' });
+    setTimeout(() => {
+      Sh.style.display = 'none'; B.style.display = 'none';
+      [B, Sh].forEach(x => x.getAnimations().forEach(a => a.cancel()));
+      if (this.shFloat) { this.shFloat.cancel(); this.shFloat = null; }
+      document.documentElement.style.overflow = '';
+      if (Math.abs(window.scrollY - this.shY) > 1) window.scrollTo(0, this.shY);
+      this.shOpen = false; this.shClosing = false;
+      this.updatePanel();
+      const o = this.shOpener;
+      if (o) o.focus({ preventScroll: true });
+      if (typeof after === 'function') after(o);
+    }, 300);
+  }
+
+  sheetGo(dir) {
+    if (!this.shOpen || this.shClosing || this.shSwapping) return;
+    this.shSwapping = true;
+    const Sh = this.sheetEl, W = Sh.querySelector('[data-shswap]'), N = Sh.querySelector('[data-shnum]'), sc = Sh.querySelector('[data-shscroll]'), Rm = this.reduce, E = 'cubic-bezier(0.16, 1, 0.3, 1)';
+    const k = (this.shK + dir + 5) % 5;
+    [W, N].forEach(x => x.animate(Rm ? [{ opacity: 1 }, { opacity: 0 }] : [{ opacity: 1, transform: 'translateX(0px)' }, { opacity: 0, transform: 'translateX(' + (-24 * dir) + 'px)' }], { duration: 150, easing: 'ease-in', fill: 'forwards' }));
+    setTimeout(() => {
+      const h0 = Sh.offsetHeight;
+      this.sheetFill(k); sc.scrollTop = 0;
+      const h1 = Sh.offsetHeight;
+      [W, N].forEach(x => { x.getAnimations().forEach(a => a.cancel()); x.animate(Rm ? [{ opacity: 0 }, { opacity: 1 }] : [{ opacity: 0, transform: 'translateX(' + (24 * dir) + 'px)' }, { opacity: 1, transform: 'translateX(0px)' }], { duration: 300, easing: E, fill: 'backwards' }); });
+      // высота меняется плавно: сдвигаем шторку от старого верхнего края к новому (снизу её продолжает «подол» того же цвета)
+      if (h0 !== h1 && !Rm) Sh.animate([{ transform: 'translateY(' + (h1 - h0) + 'px)' }, { transform: 'translateY(0px)' }], { duration: 300, easing: E });
+      setTimeout(() => { this.shSwapping = false; }, 300);
+    }, 150);
+  }
+
+  sheetAct() {
+    const act = this.sitData()[this.shK][5];
+    this.sheetClose(o => {
+      if (act === 'card') { if (o) this.openAt({ currentTarget: o }, 'contact'); return; }
+      const t = document.querySelector(act);
+      if (t) window.scrollTo({ top: t.getBoundingClientRect().top + window.scrollY, behavior: this.reduce ? 'auto' : 'smooth' });
+    });
   }
 
   layoutSit() {
     const S = this.sitRef.current;
     if (!S) return;
     const st = S.style, set = (k, v) => st.setProperty(k, v);
-    ['--s-mh', '--s-pad', '--s-hm', '--s-h2', '--s-hlh', '--s-dski', '--s-mobb', '--s-dskf', '--s-mobf', '--s-mobi', '--s-cm', '--s-cols', '--s-areas', '--s-rows', '--s-cmh', '--s-cbg', '--s-crad', '--s-cpad', '--s-us', '--s-cf', '--s-oh', '--s-om', '--s-shw', '--s-tm', '--s-tmh', '--s-tf', '--s-tlh', '--s-am', '--s-amh', '--s-af', '--s-actm', '--s-acta', '--s-bh', '--s-bp', '--s-bbg', '--s-bc', '--s-btd', '--s-bhv', '--s-bm', '--s-cdir', '--s-cai', '--s-cg', '--s-bf', '--r-l', '--r-r', '--r-t', '--r-b', '--r-w', '--r-a', '--r-f'].forEach(k => st.removeProperty(k));
+    ['--s-mh', '--s-pad', '--s-hm', '--s-h2', '--s-hlh', '--s-dski', '--s-mobb', '--s-dskf', '--s-mobf', '--s-mobi', '--s-cm', '--s-cols', '--s-areas', '--s-rows', '--s-cmh', '--s-cbg', '--s-crad', '--s-cpad', '--s-us', '--s-cf', '--s-oh', '--s-om', '--s-shw', '--s-tm', '--s-tmh', '--s-tf', '--s-tlh', '--s-am', '--s-amh', '--s-af', '--s-actm', '--s-acta', '--s-bh', '--s-bp', '--s-bbg', '--s-bc', '--s-btd', '--s-bhv', '--s-bm', '--s-cdir', '--s-cai', '--s-cg', '--s-bf', '--r-l', '--r-r', '--r-t', '--r-b', '--r-w', '--r-a', '--r-f', '--s-cdsp', '--s-bdsp', '--s-mob', '--s-hta', '--s-ef', '--s-el', '--s-ec', '--s-epl', '--s-hls', '--s-hc', '--s-fs', '--s-mfs', '--sk'].forEach(k => st.removeProperty(k));
     const w = S.offsetWidth || window.innerWidth;
     this.sMode = w <= 640 ? 'm' : w <= 1024 ? 't' : 'd';
     if (this.sMode !== 'm') {
@@ -1563,16 +1786,21 @@ class Component extends DCLogic {
       set('--r-w', W + 'px'); set('--r-l', (t ? -90 : -110) + 'px'); set('--r-b', Math.round(120 - 36 - 0.5 * W - 0.76 * Hr) + 'px');
       if (t) { set('--s-cols', 'minmax(0, 55fr) minmax(0, 45fr)'); set('--s-tf', '40px'); set('--s-oh', '300px'); set('--s-shw', '180px'); }
     } else {
-      set('--s-mh', '0px'); set('--s-pad', '88px 22px 96px'); set('--s-hm', '14px'); set('--s-h2', '36px'); set('--s-hlh', '1.08'); set('--s-dski', 'none'); set('--s-mobb', 'block');
-      set('--s-dskf', 'none'); set('--s-mobf', 'flex'); set('--s-mobi', 'inline');
-      set('--s-cm', '28px'); set('--s-cols', 'minmax(0, 1fr)'); set('--s-areas', "'bars' 'meta' 'obj' 'title' 'ans' 'act'"); set('--s-rows', 'auto auto auto auto 1fr auto');
-      set('--s-cbg', 'rgba(243,236,224,0.05)'); set('--s-crad', '24px'); set('--s-cpad', '20px 20px 24px'); set('--s-us', 'none'); set('--s-cf', '11px');
-      set('--s-oh', '190px'); set('--s-om', '14px 0 0'); set('--s-shw', '150px'); set('--s-tm', '20px 0 0'); set('--s-tf', '28px'); set('--s-tlh', '1.12'); set('--s-am', '12px 0 0'); set('--s-af', '15px');
-      set('--s-actm', '16px'); set('--s-acta', 'end'); set('--s-bh', 'auto'); set('--s-bp', '6px 0'); set('--s-bbg', 'transparent'); set('--s-bc', '#F3ECE0'); set('--s-btd', 'underline'); set('--s-bhv', 'transparent');
-      set('--s-bm', '24px'); set('--s-cdir', 'column'); set('--s-cai', 'flex-start'); set('--s-cg', '4px'); set('--s-bf', '15px');
-      // роза — справа от заголовка, резкая, без тени
-      set('--r-l', 'auto'); set('--r-r', '30px'); set('--r-b', 'auto'); set('--r-w', '44px'); set('--r-a', '-12deg'); set('--r-f', 'none');
-      const h2 = S.querySelector('#sit-h'); set('--r-t', (h2.getBoundingClientRect().top - S.getBoundingClientRect().top + 4) + 'px');
+      set('--s-mh', '0px'); set('--s-pad', '72px 22px 88px'); set('--s-hm', '16px'); set('--s-h2', '34px'); set('--s-hlh', '1.12');
+      set('--s-dskf', 'none'); set('--s-cdsp', 'none'); set('--s-bdsp', 'none'); set('--s-mob', 'block');
+      set('--s-hta', 'center'); set('--s-ef', '11px'); set('--s-el', '0.24em'); set('--s-epl', '0.24em'); set('--s-ec', '#9DA597'); set('--s-hls', '-0.01em'); set('--s-hc', '#EDE5D8'); set('--s-fs', 'antialiased'); set('--s-mfs', 'grayscale');
+      // облако историй: размеры заданы для колонки 346px и пересчитываются по ширине колонки
+      set('--sk', ((w - 44) / 346).toFixed(4));
+      // роза — справа вверху у заголовка, резкая, без тени; если касается строк заголовка — поднимаем
+      set('--r-l', 'auto'); set('--r-r', '14px'); set('--r-b', 'auto'); set('--r-w', '46px'); set('--r-a', '16deg'); set('--r-f', 'none');
+      const sr0 = S.getBoundingClientRect(), h2 = S.querySelector('#sit-h'), ln = h2.querySelectorAll('[data-s="line"]'), h2t = h2.getBoundingClientRect().top - sr0.top;
+      const rr = el => { const r = document.createRange(); r.selectNodeContents(el); return r.getBoundingClientRect().right - sr0.left; };
+      const lines = [{ top: h2t, bot: h2t + ln[0].offsetHeight, right: rr(ln[0]) }, { top: h2t + ln[0].offsetHeight, bot: h2t + h2.offsetHeight, right: rr(ln[1]) }];
+      const RW = 46, RH = RW * 985 / 487, s16 = Math.sin(16 * Math.PI / 180), cx = w - 14 - RW / 2;
+      const ok = T => lines.every(L => { const yb = Math.min(L.bot, T + RH); return yb <= L.top || cx - (yb - T - RH / 2) * s16 - 0.32 * RW >= L.right + 6; });
+      let T = h2t - 16 - h2.previousElementSibling.offsetHeight;
+      while (T > 8 && !ok(T)) T -= 2;
+      set('--r-t', Math.round(T) + 'px');
     }
     // постоянная высота: по самой высокой ситуации
     const T = S.querySelector('[data-stitle]'), A = S.querySelector('[data-sans]'), D = this.sitData(), m = this.sMode === 'm';
@@ -1580,11 +1808,7 @@ class Component extends DCLogic {
     D.forEach(d => { T.textContent = d[1]; mt = Math.max(mt, T.offsetHeight); A.textContent = m && d[3] ? d[3] : d[2]; ma = Math.max(ma, A.offsetHeight); });
     T.innerHTML = kt; A.textContent = ka; set('--s-tmh', mt + 'px'); set('--s-amh', ma + 'px');
     const card = S.querySelector('[data-scard]'), sr = S.getBoundingClientRect();
-    if (m) {
-      // карточка целиком между шапкой и нижней панелью: на низких экранах поле предмета ниже (не меньше 120px)
-      const avail = window.innerHeight - 64 - 68 - 16, over = card.offsetHeight - avail;
-      if (over > 0) set('--s-oh', Math.max(120, 190 - over) + 'px');
-    } else {
+    if (!m) {
       // роза — у правого нижнего края предмета
       const or = S.querySelector('[data-sobjs]').getBoundingClientRect(), W = this.sMode === 't' ? 200 : 260, Hr = W * 985 / 487;
       set('--r-l', 'auto'); set('--r-b', 'auto'); set('--r-r', Math.round(sr.right - or.right - 0.35 * W) + 'px'); set('--r-t', Math.round(or.bottom - sr.top - 0.55 * Hr) + 'px');
@@ -1618,6 +1842,8 @@ class Component extends DCLogic {
   // таймер автосмены = анимация полосы прогресса; пауза при наведении, удержании и вне экрана
   sitTick() {
     if (!this.sPlayed || !this.sAuto || this.reduce) return;
+    // телефон: карточки-«сторис» нет, автосмены нет
+    if (this.sMode === 'm') { if (this.sProg && this.sProg.playState === 'running') this.sProg.pause(); return; }
     const S = this.sitRef.current, m = this.sMode === 'm';
     if (!this.sProg) {
       const bar = m ? S.querySelectorAll('[data-sbar]')[this.sSel] : S.querySelectorAll('[data-spprog]')[this.sSel];
@@ -1686,18 +1912,18 @@ class Component extends DCLogic {
 
   getFlights() {
     if (!this.flights) this.flights = [
-      { id: 'rose', sec: () => this.sitRef.current, img: '[data-rose]', wrap: '[data-rosewrap]', angle: () => this.sMode === 'm' ? -12 : 35, filter: () => this.sMode === 'm' ? 'blur(0px) brightness(1)' : 'blur(8px) brightness(0.85)' },
+      { id: 'rose', sec: () => this.sitRef.current, img: '[data-rose]', wrap: '[data-rosewrap]', angle: () => this.sMode === 'm' ? 16 : 35, filter: () => this.sMode === 'm' ? 'blur(0px) brightness(1)' : 'blur(8px) brightness(0.85)' },
       { id: 'eustoma', sec: () => this.careRef.current, img: '[data-eust]', wrap: '[data-eustwrap]', angle: () => -30, filter: 'blur(0px) brightness(1)' },
       { id: 'ranunculus', sec: () => this.catRef.current, img: '[data-ran]', wrap: '[data-ranwrap]', angle: () => -25, filter: 'blur(0px) brightness(1)', test: () => { const K = this.catRef.current; return !!K && K.querySelector('[data-khead]').getBoundingClientRect().bottom < 0; } }
 ,
-      { id: 'matthiola', sec: () => this.howRef.current, img: '[data-hmat]', wrap: '[data-hmatw]', angle: () => -20, filter: () => this.hMode === 'm' ? 'blur(0px) brightness(1)' : 'blur(3px) brightness(1)', test: () => { const H = this.howRef.current; if (!H) return false; if (this.hMode === 'm') return this.hmK === 2; const r = H.querySelector('[data-hstep="2"]').getBoundingClientRect(); return r.top + r.height / 2 < window.innerHeight / 2; } },
+      { id: 'matthiola', sec: () => this.howRef.current, img: '[data-hmat]', wrap: '[data-hmatw]', angle: () => this.hMode === 'm' ? -12 : -20, filter: () => this.hMode === 'm' ? 'blur(0px) brightness(1)' : 'blur(3px) brightness(1)', test: () => { const H = this.howRef.current; if (!H) return false; if (this.hMode === 'm') return this.hmK === 2; const r = H.querySelector('[data-hstep="2"]').getBoundingClientRect(); return r.top + r.height / 2 < window.innerHeight / 2; } },
       { id: 'tulip', sec: () => this.farRef.current, img: '[data-ftul]', wrap: '[data-ftulw]', angle: () => -35, filter: () => this.fMode === 'm' ? 'blur(0px) brightness(1)' : 'blur(8px) brightness(1)' },
       { id: 'eucalyptus', sec: () => this.freshRef.current, img: '[data-reuc]', wrap: '[data-reuw]', angle: () => -30, filter: 'blur(0px) brightness(1)', pre: 'translate(-70px, -30px)', test: () => { const F = this.freshRef.current; if (!F) return false; const r = F.querySelector('[data-rcard]').getBoundingClientRect(); return r.top < -0.5 * r.height || (r.bottom < window.innerHeight * 0.5 && document.documentElement.scrollHeight - window.scrollY - window.innerHeight < 4); } },
       { id: 'astilbe', sec: () => this.giftsRef.current, img: '[data-gast]', wrap: '[data-gastw]', angle: () => 30, filter: () => this.gMode === 'm' ? 'blur(0px) brightness(1)' : 'blur(6px) brightness(1)', test: () => { const G = this.giftsRef.current; if (!G) return false; const r = G.querySelector('[data-gshow]').getBoundingClientRect(); return r.top < -0.5 * r.height || (r.bottom < window.innerHeight * 0.4 && document.documentElement.scrollHeight - window.scrollY - window.innerHeight < 4); } },
       { id: 'gypsophila', sec: () => this.wedRef.current, img: '[data-wgyp]', wrap: '[data-wgypw]', angle: () => -35, filter: 'blur(0px) brightness(1)' },
       { id: 'dianthus', sec: () => this.delRef.current, img: '[data-ddi]', wrap: '[data-ddiw]', angle: () => 25, filter: 'blur(0px) brightness(1)', test: () => { const D = this.delRef.current; if (!D) return false; const t = D.querySelector('[role="table"]').getBoundingClientRect(); return t.top < -0.5 * t.height; } },
       { id: 'peony', sec: () => this.revRef.current, img: '[data-vpeony]', wrap: '[data-vpw]', angle: () => 10, filter: 'blur(0px) brightness(1)', test: () => { const V = this.revRef.current; if (!V) return false; const r = V.getBoundingClientRect(); return r.top < -0.5 * r.height || (r.top < window.innerHeight * 0.2 && document.documentElement.scrollHeight - window.scrollY - window.innerHeight < 4); } },
-      { id: 'sprayrose', sec: () => this.occRef.current, img: '[data-orose]', wrap: '[data-orosewrap]', angle: () => 40, filter: () => this.oMode === 'm' ? 'blur(0px) brightness(1)' : 'blur(4px) brightness(1)' }
+      { id: 'sprayrose', sec: () => this.occRef.current, img: '[data-orose]', wrap: '[data-orosewrap]', angle: () => this.oMode === 'm' ? -16 : 40, filter: () => this.oMode === 'm' ? 'blur(0px) brightness(1)' : 'blur(4px) brightness(1)' }
     ];
     return this.flights;
   }
@@ -2090,15 +2316,23 @@ class Component extends DCLogic {
     const Rm = this.reduce, E = 'cubic-bezier(0.16, 1, 0.3, 1)', fade = [{ opacity: 0 }, { opacity: 1 }];
     const add = (el, kf, o) => { const an = el.animate(kf, Object.assign({ fill: 'both' }, o)); an.pause(); this.oAnims.push(an); };
     O.querySelectorAll('[data-o]').forEach(el => add(el, Rm ? fade : [{ opacity: 0, transform: 'translateY(14px)' }, { opacity: 1, transform: 'translateY(0px)' }], Rm ? { duration: 400 } : { delay: +el.dataset.t || 0, duration: 900, easing: E }));
-    add(O.querySelector('[data-oroin]'), Rm ? fade : [{ opacity: 0, transform: 'translateX(220px) rotate(25deg)' }, { opacity: 1, transform: 'translateX(0px) rotate(0deg)' }], Rm ? { duration: 400 } : { delay: 100, duration: 1600, easing: E });
+    add(O.querySelector('[data-oroin]'), Rm ? fade : [{ opacity: 0, transform: this.oMode === 'm' ? 'translate(-60px, -40px) rotate(-20deg)' : 'translateX(220px) rotate(25deg)' }, { opacity: 1, transform: 'translateX(0px) rotate(0deg)' }], Rm ? { duration: 400 } : { delay: 100, duration: 1600, easing: E });
     O.querySelectorAll('[data-occ]').forEach((c, i) => {
       add(c.querySelector('[data-oin]'), Rm ? fade : [{ opacity: 0, transform: 'translate(60px, 20px)', filter: 'blur(6px)' }, { opacity: 1, transform: 'translate(0px, 0px)', filter: 'blur(0px)' }], Rm ? { duration: 400 } : { delay: 250 + i * 90, duration: 1000, easing: E });
       if (!Rm) add(c.querySelector('[data-oobj]'), [{ transform: 'rotate(-10deg)' }, { transform: 'rotate(0deg)' }], { delay: 250 + i * 90, duration: 1200, easing: E });
     });
+    // телефон: строки по очереди, букет в арке — чуть позже строки
     O.querySelectorAll('[data-omrow]').forEach((r, i) => {
-      add(r, Rm ? fade : [{ opacity: 0, transform: 'translateY(16px)' }, { opacity: 1, transform: 'translateY(0px)' }], Rm ? { duration: 400 } : { delay: 200 + i * 80, duration: 900, easing: E });
-      if (!Rm) add(r.querySelector('[data-omobj]'), [{ transform: 'rotate(-12deg) scale(0.92)', filter: 'blur(5px)' }, { transform: 'rotate(0deg) scale(1)', filter: 'blur(0px)' }], { delay: 200 + i * 80, duration: 1100, easing: E });
+      add(r, Rm ? fade : [{ opacity: 0, transform: 'translateY(16px)' }, { opacity: 1, transform: 'translateY(0px)' }], Rm ? { duration: 400 } : { delay: 200 + i * 90, duration: 800, easing: E });
+      if (!Rm) add(r.querySelector('[data-omobj]'), [{ opacity: 0, transform: 'translateY(20px) rotate(3deg)' }, { opacity: 1, transform: 'translateY(0px) rotate(0deg)' }], { delay: 320 + i * 90, duration: 800, easing: E });
     });
+    this.oMFloat = [];
+    if (!Rm && this.props.ambient !== false) {
+      O.querySelectorAll('[data-omfloat]').forEach((el, i) => { const a = el.animate([{ transform: 'translateY(0px)' }, { transform: 'translateY(-3px)' }, { transform: 'translateY(0px)' }, { transform: 'translateY(3px)' }, { transform: 'translateY(0px)' }], { duration: 7000, delay: -1200 * i, iterations: Infinity, easing: 'ease-in-out' }); a.pause(); this.oMFloat.push(a); });
+      const M = O.querySelector('[data-omenu]');
+      this.oMIO = new IntersectionObserver(es => es.forEach(e => this.oMFloat.forEach(a => { if (e.isIntersecting && this.oMode === 'm') { if (a.playState !== 'running') a.play(); } else if (a.playState === 'running') a.pause(); })));
+      if (M) this.oMIO.observe(M);
+    }
     this.oIO = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { this.oIO.disconnect(); this.playOcc(); } }, { threshold: this.oMode === 'm' ? 0.1 : 0.25 });
     this.oIO.observe(O);
     const T = this.oTrack;
@@ -2133,7 +2367,7 @@ class Component extends DCLogic {
 
   occPress(a, on) {
     if (this.reduce) return;
-    a.querySelector('[data-omarr]').style.transform = on ? 'translateX(4px)' : '';
+    a.querySelector('[data-omarr]').style.backgroundColor = on ? 'rgba(243,236,224,0.08)' : 'transparent';
     a.querySelector('[data-omlift]').style.transform = on ? 'translateY(-4px)' : '';
   }
 
@@ -2141,15 +2375,27 @@ class Component extends DCLogic {
     const O = this.occRef.current;
     if (!O) return;
     const st = O.style, set = (k, v) => st.setProperty(k, v);
-    ['--o-pad', '--o-hpad', '--o-h2', '--o-dsk', '--o-cw', '--o-gap', '--o-side', '--o-snap', '--o-oh', '--o-word', '--o-rr', '--o-rt', '--o-rh', '--o-mob', '--o-rf', '--o-hm', '--o-hlh', '--o-dski', '--o-mobb', '--o-trk', '--o-mmenu'].forEach(k => st.removeProperty(k));
+    ['--o-pad', '--o-hpad', '--o-h2', '--o-dsk', '--o-cw', '--o-gap', '--o-side', '--o-snap', '--o-oh', '--o-word', '--o-rr', '--o-rt', '--o-rh', '--o-mob', '--o-rf', '--o-hm', '--o-hlh', '--o-dski', '--o-mobb', '--o-trk', '--o-mmenu', '--o-mh', '--o-fs', '--o-mfs', '--o-rl', '--o-ra', '--o-hjc', '--o-hta', '--o-ef', '--o-el', '--o-epl', '--o-ec', '--o-hls', '--o-hc', '--o-hws', '--o-acc'].forEach(k => st.removeProperty(k));
     const w = O.offsetWidth || window.innerWidth;
     this.oMode = w <= 640 ? 'm' : w <= 1024 ? 't' : 'd';
     if (this.oMode === 't') { set('--o-cw', '260px'); set('--o-h2', '48px'); set('--o-oh', '190px'); set('--o-word', '40px'); set('--o-hpad', '0 18% 0 5%'); set('--o-side', '5%'); }
     if (this.oMode === 'm') {
       // телефон: вместо карусели — вертикальное меню
-      set('--o-pad', '88px 0 96px'); set('--o-hpad', '0 22px'); set('--o-h2', '36px'); set('--o-hlh', '1.08'); set('--o-hm', '14px'); set('--o-dsk', 'none'); set('--o-dski', 'none'); set('--o-mobb', 'block');
-      set('--o-trk', 'none'); set('--o-mmenu', 'flex');
-      set('--o-rr', '44px'); set('--o-rt', '112px'); set('--o-rh', '80px'); set('--o-rf', 'none');
+      set('--o-mh', '0px'); set('--o-pad', '72px 0 80px'); set('--o-hpad', '0 22px'); set('--o-hm', '16px'); set('--o-hlh', '1.12'); set('--o-dsk', 'none');
+      set('--o-trk', 'none'); set('--o-mmenu', 'flex'); set('--o-fs', 'antialiased'); set('--o-mfs', 'grayscale');
+      set('--o-hjc', 'center'); set('--o-hta', 'center'); set('--o-ef', '11px'); set('--o-el', '0.24em'); set('--o-epl', '0.24em'); set('--o-ec', '#9DA597');
+      set('--o-hls', '-0.01em'); set('--o-hc', '#EDE5D8'); set('--o-hws', 'nowrap'); set('--o-acc', '#D2BC94');
+      // заголовок одной строкой: 34px, если не помещается — 31px
+      const h2 = O.querySelector('#occ-h'); set('--o-h2', '34px');
+      if (h2.scrollWidth > h2.parentElement.parentElement.clientWidth - 44 + 1) set('--o-h2', '31px');
+      // кустовая роза — слева вверху, резкая; если касается заголовка — поднимаем
+      set('--o-rl', '14px'); set('--o-rr', 'auto'); set('--o-rh', '84px'); set('--o-ra', '-16deg'); set('--o-rf', 'none');
+      const orr = O.getBoundingClientRect(), rg = document.createRange(); rg.selectNodeContents(h2);
+      const hr = rg.getBoundingClientRect(), hTop = h2.offsetTop + h2.offsetParent.offsetTop + (h2.offsetHeight - parseFloat(getComputedStyle(h2).fontSize)) / 2, hLeft = hr.left - orr.left;
+      const RH = 84, s16 = Math.sin(16 * Math.PI / 180), c16 = Math.cos(16 * Math.PI / 180), cx = 14 + RH * 95 / 242 / 2;
+      let rt = 18;
+      while (rt > 4 && cx + s16 * RH / 2 + 6 > hLeft && rt + RH / 2 + c16 * RH / 2 + 4 > hTop) rt -= 2;
+      set('--o-rt', rt + 'px');
     }
     this.occProgress();
   }
@@ -2189,6 +2435,18 @@ class Component extends DCLogic {
   occGo(e) {
     const a = e.currentTarget, go = a.dataset.go;
     if (this.oDragged) { e.preventDefault(); return; }
+    // телефон: строка откликается 200 мс, затем переход
+    if (a.hasAttribute('data-omrow') && !e.oDelayed) {
+      e.preventDefault();
+      if (!this.reduce) this.occPress(a, true);
+      clearTimeout(this.oGoT);
+      this.oGoT = setTimeout(() => {
+        this.occPress(a, false);
+        if (go === 'wed') { const W = document.getElementById('wedding'); if (W) window.scrollTo({ top: W.getBoundingClientRect().top + window.scrollY, behavior: this.reduce ? 'auto' : 'smooth' }); return; }
+        this.occGo({ currentTarget: a, oDelayed: true, preventDefault: () => {} });
+      }, this.reduce ? 0 : 200);
+      return;
+    }
     if (go === 'wed') return;
     e.preventDefault();
     const K = this.catRef.current;
@@ -2206,8 +2464,17 @@ class Component extends DCLogic {
     this.layoutHow();
     const Rm = this.reduce, E = 'cubic-bezier(0.16, 1, 0.3, 1)', fade = [{ opacity: 0 }, { opacity: 1 }];
     const mk = (el, kf, o) => { const an = el.animate(kf, Object.assign({ fill: 'both' }, o)); an.pause(); this.hAnims.push(an); return an; };
-    const left = [...H.querySelectorAll('[data-hl]')].map((el, i) => mk(el, Rm ? fade : [{ opacity: 0, transform: 'translateY(14px)' }, { opacity: 1, transform: 'translateY(0px)' }], Rm ? { duration: 400 } : { delay: i * 100, duration: 900, easing: E }));
-    left.push(mk(H.querySelector('[data-hmin]'), Rm ? fade : [{ opacity: 0, transform: 'translateY(120px) rotate(10deg)' }, { opacity: 1, transform: 'translateY(0px) rotate(0deg)' }], Rm ? { duration: 400 } : { delay: 200, duration: 1400, easing: E }));
+    let left;
+    if (this.hMode === 'm') {
+      // телефон: открытка поднимается, затем по очереди содержимое; маттиола — сверху-справа через 300 мс
+      const HL = H.querySelector('[data-hleft]'), seq = [...HL.querySelectorAll('[data-hl]')].filter(el => !el.hasAttribute('data-hbtns') && getComputedStyle(el).display !== 'none').concat([HL.querySelector('[data-hbtn]'), HL.querySelector('[data-hcall]')]);
+      left = [mk(HL, Rm ? fade : [{ opacity: 0, transform: 'translateY(24px)' }, { opacity: 1, transform: 'translateY(0px)' }], Rm ? { duration: 400 } : { duration: 900, easing: E })];
+      seq.forEach((el, i) => left.push(mk(el, Rm ? fade : [{ opacity: 0, transform: 'translateY(12px)' }, { opacity: 1, transform: 'translateY(0px)' }], Rm ? { duration: 400 } : { delay: 250 + i * 100, duration: 800, easing: E })));
+      left.push(mk(H.querySelector('[data-hmin]'), Rm ? fade : [{ opacity: 0, transform: 'translate(40px, -50px) rotate(-6deg)' }, { opacity: 1, transform: 'translate(0px, 0px) rotate(0deg)' }], Rm ? { duration: 400 } : { delay: 300, duration: 1400, easing: E }));
+    } else {
+      left = [...H.querySelectorAll('[data-hl]')].map((el, i) => mk(el, Rm ? fade : [{ opacity: 0, transform: 'translateY(14px)' }, { opacity: 1, transform: 'translateY(0px)' }], Rm ? { duration: 400 } : { delay: i * 100, duration: 900, easing: E }));
+      left.push(mk(H.querySelector('[data-hmin]'), Rm ? fade : [{ opacity: 0, transform: 'translateY(120px) rotate(10deg)' }, { opacity: 1, transform: 'translateY(0px) rotate(0deg)' }], Rm ? { duration: 400 } : { delay: 200, duration: 1400, easing: E }));
+    }
     const ph = mk(H.querySelector('[data-hpin]'), Rm ? fade : [{ opacity: 0, transform: 'translateY(80px) rotate(6deg)', filter: 'blur(8px)' }, { opacity: 1, transform: 'translateY(0px) rotate(0deg)', filter: 'blur(0px)' }], Rm ? { duration: 400 } : { delay: 150, duration: 1300, easing: E });
     this.hIO = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { this.hIO.disconnect(); left.forEach(a => a.play()); ph.play(); this.howFloat(); this.hReady = true; this.updateHow(); } }, { threshold: 0.2 });
     this.hIO.observe(H);
@@ -2218,7 +2485,13 @@ class Component extends DCLogic {
     this.hFloating = true;
     const H = this.howRef.current;
     this.hAmb.push(H.querySelector('[data-hpfloat]').animate([{ transform: 'translateY(0px)' }, { transform: 'translateY(-4px)' }, { transform: 'translateY(0px)' }, { transform: 'translateY(4px)' }, { transform: 'translateY(0px)' }], { duration: 7000, iterations: Infinity, easing: 'ease-in-out' }));
-    this.hAmb.push(H.querySelector('[data-hmfloat]').animate([{ transform: 'translateY(0px) rotate(0deg)' }, { transform: 'translateY(-6px) rotate(1.5deg)' }, { transform: 'translateY(0px) rotate(0deg)' }, { transform: 'translateY(6px) rotate(-1.5deg)' }, { transform: 'translateY(0px) rotate(0deg)' }], { duration: 9000, delay: 1400, iterations: Infinity, easing: 'ease-in-out' }));
+    if (this.hMode === 'm') {
+      // телефон: левитация маттиолы ±4px, только пока открытка на экране
+      const mf = H.querySelector('[data-hmfloat]').animate([{ transform: 'translateY(0px)' }, { transform: 'translateY(-4px)' }, { transform: 'translateY(0px)' }, { transform: 'translateY(4px)' }, { transform: 'translateY(0px)' }], { duration: 7000, delay: 1700, iterations: Infinity, easing: 'ease-in-out' });
+      this.hAmb.push(mf);
+      this.hMIO = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { if (mf.playState !== 'running') mf.play(); } else if (mf.playState === 'running') mf.pause(); }));
+      this.hMIO.observe(H.querySelector('[data-hleft]'));
+    } else this.hAmb.push(H.querySelector('[data-hmfloat]').animate([{ transform: 'translateY(0px) rotate(0deg)' }, { transform: 'translateY(-6px) rotate(1.5deg)' }, { transform: 'translateY(0px) rotate(0deg)' }, { transform: 'translateY(6px) rotate(-1.5deg)' }, { transform: 'translateY(0px) rotate(0deg)' }], { duration: 9000, delay: 1400, iterations: Infinity, easing: 'ease-in-out' }));
     H.querySelectorAll('[data-mtyping] [data-dot]').forEach((d, i) => this.hAmb.push(d.animate([{ transform: 'translateY(0px)' }, { transform: 'translateY(-0.3em)', offset: 0.3 }, { transform: 'translateY(0px)', offset: 0.6 }, { transform: 'translateY(0px)' }], { duration: 600, delay: i * 120, iterations: Infinity, easing: 'ease-in-out' })));
   }
 
@@ -2266,7 +2539,7 @@ class Component extends DCLogic {
     const H = this.howRef.current;
     if (!H) return;
     const st = H.style, set = (k, v) => st.setProperty(k, v);
-    ['--h-pch', '--h-pt', '--h-pih', '--h-pdir', '--h-pgap', '--h-stepsd', '--h-mth', '--h-dir', '--h-lw', '--h-lpos', '--h-lh', '--h-lpad', '--h-h2', '--h-ind', '--h-mr', '--h-mb', '--h-mh', '--h-rcols', '--h-rpb', '--h-dsk', '--h-mob', '--h-sh', '--h-spad', '--h-st', '--h-ph', '--h-bw', '--h-mt', '--h-mf', '--h-hm', '--h-hlh', '--h-pm', '--h-bdir', '--h-bai', '--h-bgap', '--h-bh', '--h-bagl'].forEach(k => st.removeProperty(k));
+    ['--h-pch', '--h-pt', '--h-pih', '--h-pdir', '--h-pgap', '--h-stepsd', '--h-mth', '--h-dir', '--h-lw', '--h-lpos', '--h-lh', '--h-lpad', '--h-h2', '--h-ind', '--h-mr', '--h-mb', '--h-mh', '--h-rcols', '--h-rpb', '--h-dsk', '--h-mob', '--h-sh', '--h-spad', '--h-st', '--h-ph', '--h-bw', '--h-mt', '--h-mf', '--h-hm', '--h-hlh', '--h-pm', '--h-bdir', '--h-bai', '--h-bgap', '--h-bh', '--h-bagl', '--h-las', '--h-lmar', '--h-lrad', '--h-lov', '--h-fs', '--h-mfs', '--h-mz', '--h-ma', '--h-lta', '--h-ef', '--h-el', '--h-epl', '--h-ec', '--h-hls', '--h-hc', '--h-l2d', '--h-l2sp', '--h-acc', '--h-pmx', '--h-pmw', '--h-pf', '--h-psp', '--h-pbr', '--h-bm', '--h-brad'].forEach(k => st.removeProperty(k));
     const w = H.offsetWidth || window.innerWidth;
     this.hMode = w <= 640 ? 'm' : w <= 1024 ? 't' : 'd';
     if (this.hMode !== 'm') {
@@ -2275,10 +2548,15 @@ class Component extends DCLogic {
     }
     if (this.hMode === 't') { set('--h-lw', '40%'); set('--h-h2', '52px'); set('--h-ph', 'min(64vh, 560px)'); set('--h-st', '40px'); set('--h-mh', '200px'); set('--h-bw', '220px'); set('--h-spad', '0 8% 0 2%'); }
     if (this.hMode === 'm') {
-      set('--h-dir', 'column'); set('--h-lw', 'auto'); set('--h-lpos', 'relative'); set('--h-lh', 'auto'); set('--h-lpad', '88px 22px 64px'); set('--h-h2', '36px'); set('--h-hlh', '1.08'); set('--h-hm', '14px'); set('--h-ind', 'none'); set('--h-pm', '16px');
-      set('--h-bdir', 'column'); set('--h-bai', 'stretch'); set('--h-bgap', '6px'); set('--h-bh', '52px');
-      // маттиола — справа от заголовка, резкая, внутри полосы
-      set('--h-mr', '40px'); set('--h-mt', '118px'); set('--h-mb', 'auto'); set('--h-mh', '100px'); set('--h-mf', 'none');
+      // вводная часть — тёмная «открытка» на светлом фоне: 64px сверху, по 12px по бокам, 48px до блока с телефоном
+      set('--h-dir', 'column'); set('--h-lw', 'auto'); set('--h-lpos', 'relative'); set('--h-lh', 'auto'); set('--h-las', 'stretch'); set('--h-lmar', '64px 12px 48px'); set('--h-lrad', '3px'); set('--h-lov', 'visible'); set('--h-lpad', '68px 30px 64px');
+      set('--h-fs', 'antialiased'); set('--h-mfs', 'grayscale'); set('--h-lta', 'center');
+      set('--h-ef', '11px'); set('--h-el', '0.24em'); set('--h-epl', '0.24em'); set('--h-ec', '#9DA597');
+      set('--h-h2', '34px'); set('--h-hlh', '1.12'); set('--h-hm', '16px'); set('--h-hls', '-0.01em'); set('--h-hc', '#EDE5D8'); set('--h-l2d', 'inline-block'); set('--h-l2sp', 'inline'); set('--h-acc', '#D2BC94'); set('--h-ind', 'none');
+      set('--h-pm', '18px'); set('--h-pmx', 'auto'); set('--h-pmw', '300px'); set('--h-pf', '15px'); set('--h-psp', 'none'); set('--h-pbr', 'block');
+      set('--h-bm', '30px'); set('--h-bdir', 'column'); set('--h-bai', 'stretch'); set('--h-bgap', '6px'); set('--h-bh', '52px'); set('--h-brad', '26px');
+      // маттиола — на правом верхнем углу открытки, выходит за верхний край
+      set('--h-mr', '18px'); set('--h-mt', '-58px'); set('--h-mb', 'auto'); set('--h-mh', '150px'); set('--h-mf', 'none'); set('--h-ma', '-12deg'); set('--h-mz', '2');
       set('--h-rcols', 'minmax(0, 1fr)'); set('--h-rpb', '48px'); set('--h-dsk', 'none'); set('--h-mob', 'flex');
       set('--h-sh', 'auto'); set('--h-spad', '64px 22px'); set('--h-st', '30px'); set('--h-ph', 'calc(64vw * 1400 / 703)'); set('--h-bw', '34vw');
       H.querySelectorAll('[data-hstep]').forEach(s => { s.style.opacity = '1'; });
@@ -2385,10 +2663,19 @@ class Component extends DCLogic {
       if (el.hasAttribute('data-fcard') && this.fMode === 'm' && !Rm) { mk(el, [{ opacity: 0, transform: 'translateX(40px)' }, { opacity: 1, transform: 'translateX(0px)' }], { delay: 1000 + ci++ * 120, duration: 900, easing: E }); return; }
       mk(el, Rm ? fade : (el.hasAttribute('data-fl2') ? [{ opacity: 0, transform: 'translateX(-24px)' }, { opacity: 1, transform: 'translateX(0px)' }] : up), Rm ? { duration: 400 } : { delay: 400 + k * 100, duration: 1000, easing: E });
     });
-    // телефон: главная фраза письма — по словам, пояснение следом
+    // телефон: записка выплывает через 200 мс после портрета, цитата — по словам, затем абзац и подпись
+    const fn = F.querySelector('[data-fnote]'); if (fn) mk(fn, Rm ? fade : [{ opacity: 0, transform: 'translateY(24px) rotate(-1.5deg)' }, { opacity: 1, transform: 'translateY(0px) rotate(0deg)' }], Rm ? { duration: 400 } : { delay: 200, duration: 900, easing: E });
     const qw = [...F.querySelectorAll('[data-fqw]')];
-    qw.forEach((s, i) => mk(s, Rm ? fade : [{ opacity: 0, transform: 'translateY(10px)' }, { opacity: 1, transform: 'translateY(0px)' }], Rm ? { duration: 400 } : { delay: 700 + i * 35, duration: 600, easing: E }));
-    const qx = F.querySelector('[data-fqx]'); if (qx) mk(qx, Rm ? fade : up, Rm ? { duration: 400 } : { delay: 700 + qw.length * 35 + 200, duration: 900, easing: E });
+    qw.forEach((s, i) => mk(s, Rm ? fade : [{ opacity: 0, transform: 'translateY(10px)' }, { opacity: 1, transform: 'translateY(0px)' }], Rm ? { duration: 400 } : { delay: 600 + i * 40, duration: 600, easing: E }));
+    const qx = F.querySelector('[data-fqx]'); if (qx) mk(qx, Rm ? fade : up, Rm ? { duration: 400 } : { delay: 600 + qw.length * 40 + 150, duration: 900, easing: E });
+    const sg = F.querySelector('[data-fsig]'); if (sg) mk(sg, Rm ? fade : up, Rm ? { duration: 400 } : { delay: 600 + qw.length * 40 + 350, duration: 900, easing: E });
+    // телефон: обещания — по очереди, когда колонка появляется на экране
+    const PR = F.querySelector('[data-fprom]');
+    if (PR) {
+      const pa = [...PR.querySelectorAll('[data-fpr]')].map((el, i) => { const a = el.animate(Rm ? fade : [{ opacity: 0, transform: 'translateY(12px)' }, { opacity: 1, transform: 'translateY(0px)' }], Rm ? { duration: 400, fill: 'both' } : { delay: i * 120, duration: 900, easing: E, fill: 'both' }); a.pause(); return a; });
+      this.fPIO = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { this.fPIO.disconnect(); pa.forEach(a => a.play()); } }, { threshold: 0.15 });
+      this.fPIO.observe(PR);
+    }
     mk(F.querySelector('[data-fy2]'), Rm ? fade : [{ opacity: 0, transform: 'translateY(20px)' }, { opacity: 1, transform: 'translateY(0px)' }], Rm ? { duration: 400 } : { delay: 300, duration: 1200, easing: E });
     mk(F.querySelector('[data-ftin]'), Rm ? fade : [{ opacity: 0, transform: 'translateX(180px) rotate(14deg)' }, { opacity: 1, transform: 'translateX(0px) rotate(0deg)' }], Rm ? { duration: 400 } : { delay: 300, duration: 1600, easing: E });
     this.fIO = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { this.fIO.disconnect(); this.playFar(); } }, { threshold: 0.2 });
@@ -2410,23 +2697,23 @@ class Component extends DCLogic {
     const F = this.farRef.current;
     if (!F) return;
     const st = F.style, set = (k, v) => st.setProperty(k, v);
-    ['--f-s1', '--f-s2', '--f-pad', '--f-disp', '--f-num', '--f-h2', '--f-let', '--f-step', '--f-pts', '--f-ypos', '--f-ydisp', '--f-ym', '--f-ylm', '--f-ppos', '--f-pl', '--f-pm', '--f-ph', '--f-pw', '--f-pbb', '--f-dsk', '--f-mob', '--f-rpos', '--f-rl', '--f-rr', '--f-rdisp', '--f-lm', '--f-prm', '--f-pcols', '--f-pgap', '--f-pdisp', '--f-pnw', '--f-pn', '--f-ptm', '--f-tr', '--f-tt', '--f-th', '--f-tf', '--f-pilb', '--f-pild', '--f-p2d', '--f-hm', '--f-hlh', '--f-nrow', '--f-lord', '--f-sdisp', '--f-pwai', '--f-pwbb', '--f-letd', '--f-prmar', '--f-prpad', '--f-paf', '--f-pac', '--f-pox', '--f-pss', '--f-cbt', '--f-cpad', '--f-cbg', '--f-crad'].forEach(k => st.removeProperty(k));
+    ['--f-s1', '--f-s2', '--f-pad', '--f-disp', '--f-num', '--f-h2', '--f-let', '--f-step', '--f-pts', '--f-ypos', '--f-ydisp', '--f-ym', '--f-ylm', '--f-ppos', '--f-pl', '--f-pm', '--f-ph', '--f-pw', '--f-pbb', '--f-dsk', '--f-mob', '--f-rpos', '--f-rl', '--f-rr', '--f-rdisp', '--f-lm', '--f-prm', '--f-pcols', '--f-pgap', '--f-pdisp', '--f-pnw', '--f-pn', '--f-ptm', '--f-tr', '--f-tt', '--f-th', '--f-tf', '--f-pilb', '--f-pild', '--f-p2d', '--f-hm', '--f-hlh', '--f-nrow', '--f-lord', '--f-sdisp', '--f-pwai', '--f-pwbb', '--f-letd', '--f-prmar', '--f-prpad', '--f-paf', '--f-pac', '--f-pox', '--f-pss', '--f-cbt', '--f-cpad', '--f-cbg', '--f-crad', '--f-mh', '--f-fs', '--f-mfs', '--f-acc', '--f-prd'].forEach(k => st.removeProperty(k));
     const W = F.offsetWidth || window.innerWidth;
     this.fMode = W <= 640 ? 'm' : W <= 1024 ? 't' : 'd';
     if (this.fMode === 'm') {
-      set('--f-pad', '88px 22px 96px'); set('--f-disp', 'flex'); set('--f-rdisp', 'contents'); set('--f-rpos', 'static'); set('--f-ypos', 'static'); set('--f-ydisp', 'none'); set('--f-ym', '28px 0 0'); set('--f-ylm', '0px');
-      set('--f-nrow', 'flex'); set('--f-lord', '5'); set('--f-sdisp', 'none'); set('--f-hm', '14px'); set('--f-hlh', '1.08'); set('--f-pild', 'block'); set('--f-pilb', '20px'); set('--f-p2d', 'none'); set('--f-tf', 'none');
+      set('--f-mh', '0px'); set('--f-pad', '88px 22px 88px'); set('--f-disp', 'flex'); set('--f-rdisp', 'contents'); set('--f-rpos', 'static'); set('--f-ypos', 'static'); set('--f-ydisp', 'none'); set('--f-ym', '28px 0 0'); set('--f-ylm', '0px');
+      set('--f-fs', 'antialiased'); set('--f-mfs', 'grayscale'); set('--f-acc', '#D2BC94');
+      // плашка-заглушка — выше зоны, которую перекрывает записка (44px)
+      set('--f-lord', '5'); set('--f-sdisp', 'none'); set('--f-hm', '14px'); set('--f-hlh', '1.08'); set('--f-pild', 'block'); set('--f-pilb', '60px'); set('--f-p2d', 'none'); set('--f-tf', 'none');
       set('--f-num', '120px'); set('--f-h2', '36px'); set('--f-step', '0px'); set('--f-s1', '0px'); set('--f-s2', '0px'); set('--f-let', '21px'); set('--f-lm', '28px');
-      set('--f-ppos', 'relative'); set('--f-pl', '0px'); set('--f-pm', '28px 0 0'); set('--f-ph', 'auto'); set('--f-pw', '74%'); set('--f-pbb', 'none'); set('--f-pwai', 'flex-end'); set('--f-pwbb', '1px solid rgba(243,236,224,0.15)'); set('--f-letd', 'none');
-      set('--f-prmar', '0 -22px'); set('--f-prpad', '0 22px'); set('--f-paf', 'column'); set('--f-pac', '76vw'); set('--f-pox', 'auto'); set('--f-pss', 'x mandatory'); set('--f-cbt', 'none'); set('--f-cpad', '22px'); set('--f-cbg', 'rgba(243,236,224,0.06)'); set('--f-crad', '20px'); set('--f-dsk', 'none'); set('--f-mob', 'block');
-      set('--f-prm', '36px'); set('--f-pcols', 'none'); set('--f-pgap', '12px'); set('--f-pdisp', 'block'); set('--f-pnw', 'auto'); set('--f-pn', '44px'); set('--f-ptm', '14px');
+      set('--f-ppos', 'relative'); set('--f-pl', '0px'); set('--f-pm', '28px 0 0'); set('--f-ph', 'auto'); set('--f-pw', '74%'); set('--f-pbb', 'none'); set('--f-pwai', 'flex-end'); set('--f-letd', 'none');
+      // лента карточек заменена колонкой обещаний
+      set('--f-prd', 'none'); set('--f-dsk', 'none'); set('--f-mob', 'block');
       // тюльпан — справа от заголовка, резкий, целиком в экране
       set('--f-tr', '40px'); set('--f-tt', '106px'); set('--f-th', '100px');
       const fd = F.querySelector('[data-fdash]'); if (fd) fd.parentElement.style.textIndent = '0px';
       // «27» слева от портрета, верх цифры — на 18% высоты фото
       const y2 = F.querySelector('[data-fy2]'), fp = F.querySelector('[data-fport]'); if (y2 && fp) y2.style.top = Math.round(fp.offsetHeight * 0.18) + 'px';
-      const row = F.querySelector('[data-fprow]');
-      if (row && !row._dots) { row._dots = true; row.addEventListener('scroll', () => { const c = row.querySelector('[data-fcard]'), k = Math.round(row.scrollLeft / Math.max(1, c.offsetWidth + 12)); F.querySelectorAll('[data-fdots] > span').forEach((d, j) => { d.style.background = j === k ? '#D9A79C' : 'rgba(243,236,224,0.25)'; }); }, { passive: true }); }
       const pw = F.querySelector('[data-fportw]'); pw.style.alignSelf = 'center'; pw.style.width = '100%';
       F.style.flexDirection = 'column'; F.style.alignItems = '';
       Object.assign(F.querySelector('[data-fright]').style, { position: '', left: '', right: '', top: '', bottom: '', marginLeft: '', marginRight: '', flex: '', minWidth: '' });
@@ -3001,7 +3288,7 @@ class Component extends DCLogic {
     const FB = this.conRef.current && this.conRef.current.querySelector('[data-nbqb]');
     let finVis = false;
     if (FB) { const r = FB.getBoundingClientRect(), vis = Math.min(r.bottom, window.innerHeight) - Math.max(r.top, 0); finVis = vis > 0 && vis / Math.max(1, Math.min(r.height, window.innerHeight)) >= 0.2; }
-    const on = past && !finVis && (!Ft || Ft.getBoundingClientRect().top > window.innerHeight - 80);
+    const on = past && !finVis && !this.shOpen && (!Ft || Ft.getBoundingClientRect().top > window.innerHeight - 80);
     this.updWedPath();
     // страховка: если букет «потерял» финал, пока блок на экране — сажаем снова
     if (this.nDocked && bq && !bq.docked && FB) { const r = FB.getBoundingClientRect(), v = Math.min(r.bottom, window.innerHeight) - Math.max(r.top, 0); if (v / Math.max(1, Math.min(r.height, window.innerHeight)) >= 0.4) { this.nDocked = false; this.dockBouquet(); } }
@@ -3166,6 +3453,13 @@ class Component extends DCLogic {
       rowEnter: e => { if (this.sMode === 'm') return; this.stopAuto(); const i = +e.currentTarget.dataset.rowbtn; clearTimeout(this.sHoverT); this.sHoverT = setTimeout(() => this.selectSit(i), 150); },
       rowLeave: () => clearTimeout(this.sHoverT),
       sitPill: e => { this.stopAuto(); this.selectSit(+e.currentTarget.dataset.spill, { user: true }); },
+      sitOpen: e => this.sheetOpen(+e.currentTarget.dataset.sc, e.currentTarget),
+      scDown: e => { const d = e.currentTarget.querySelector('[data-scdisc]'); d.getAnimations().forEach(a => a.cancel()); d.animate([{ transform: 'scale(1)' }, { transform: 'scale(0.97)' }], { duration: 150, easing: 'ease-out', fill: 'forwards' }); this.scPressed = d; },
+      scUp: e => { const d = e.currentTarget.querySelector('[data-scdisc]'); if (this.scPressed !== d) return; this.scPressed = null; d.getAnimations().forEach(a => a.cancel()); d.animate([{ transform: 'scale(0.97)' }, { transform: 'scale(1)' }], { duration: 150, easing: 'ease-out' }); },
+      sheetClose: () => this.sheetClose(),
+      sheetNext: () => this.sheetGo(1),
+      sheetAct: () => this.sheetAct(),
+      sheetKey: e => { if (e.key !== 'Tab') return; const f = [...this.sheetEl.querySelectorAll('button')]; const first = f[0], last = f[f.length - 1]; if (e.shiftKey && (document.activeElement === first || document.activeElement === this.sheetEl.querySelector('[data-shtitle]'))) { e.preventDefault(); last.focus(); } else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); } },
       sitHoverIn: () => { if (this.sMode === 'm') return; this.sHover = true; this.sitTick(); },
       sitHoverOut: () => { if (this.sMode === 'm') return; this.sHover = false; this.sitTick(); },
       sitAct: e => { const a = e.currentTarget; if (a.dataset.act === 'card') { e.preventDefault(); this.openAt({ currentTarget: a }, 'contact'); } },
