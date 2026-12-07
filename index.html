@@ -1856,7 +1856,7 @@ class Component extends DCLogic {
     Sh.querySelector('[data-shtitle]').textContent = nb(d[1]);
     Sh.querySelector('[data-shans]').textContent = d[3] || d[2];
     Sh.querySelector('[data-shact]').textContent = d[4];
-    Sh.querySelector('[data-shimg]').src = 'assets/' + imgs[k] + '.webp';
+    Sh.querySelector('[data-shimg]').src = 'assets/' + imgs[k] + '.webp?v=202612072052';
     Sh.querySelector('[data-shobj]').style.height = hs[k] + '%';
     this.shK = k;
   }
@@ -2258,7 +2258,7 @@ class Component extends DCLogic {
         ['Корзина с пионовидными розами', 4600, '4 600 ₽', 'Композиции и растения', 'Кустовые пионовидные розы в плетёной корзине'],
         ['Орхидея фаленопсис', 1950, 'от 1 950 ₽', 'Композиции и растения', 'Белая орхидея в керамическом кашпо']
       ];
-      this._cat = D.map((d, i) => ({ i, name: d[0], p: d[1], price: d[2], pfx: d[2].indexOf('от ') === 0 ? 'от ' : '', pnum: d[2].indexOf('от ') === 0 ? d[2].slice(3) : d[2], cat: d[3], comp: d[4], img: ((window.__resources || {})['cat' + String(i + 1).padStart(2, '0')]) || ('assets/catalog-' + String(i + 1).padStart(2, '0') + '.webp?v=20261207') }));
+      this._cat = D.map((d, i) => ({ i, name: d[0], p: d[1], price: d[2], pfx: d[2].indexOf('от ') === 0 ? 'от ' : '', pnum: d[2].indexOf('от ') === 0 ? d[2].slice(3) : d[2], cat: d[3], comp: d[4], img: ((window.__resources || {})['cat' + String(i + 1).padStart(2, '0')]) || ('assets/catalog-' + String(i + 1).padStart(2, '0') + '.webp?v=202612072052') }));
     }
     return this._cat;
   }
